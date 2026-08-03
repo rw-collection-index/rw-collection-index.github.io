@@ -198,7 +198,7 @@ const AudioRenderer = ({ path, alt }: { path: string, alt: string }) => {
     return (
         <div className="flex justify-center">
             <figure className="w-full max-w-xl">
-                <audio controls src={`audio/${path}`} className="w-full">
+                <audio controls src={assetUrl(`audio/${path}`)} className="w-full">
                     Your browser does not support the audio element.
                 </audio>
                 {alt && <figcaption className="text-sm text-center text-gray-400 mt-2">{alt}</figcaption>}
