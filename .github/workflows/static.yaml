@@ -30,7 +30,7 @@ jobs:
           node-version: 20
 
       - name: Install dependencies
-        run: cd site && npm install --legacy-peer-deps
+        run: cd site && npm install
 
       - name: Build project
         run: cd site && npm run build
