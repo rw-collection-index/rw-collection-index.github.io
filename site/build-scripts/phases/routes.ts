@@ -39,7 +39,7 @@ import {
 import type { PearlData } from '../../src/app/types/types';
 import { SITE_URL, DEFAULT_OG_IMAGE } from '../../src/app/config/site';
 
-const DEFAULT_TITLE = `${SITE_NAME} | Pearls, Broadcasts, Downpour & The Watcher DLC`;
+const DEFAULT_TITLE = `${SITE_NAME}: Pearls, Broadcasts, Downpour & The Watcher DLC`;
 const DEFAULT_DESCRIPTION =
     'Explore and track all Pearls, Broadcasts, Downpour and The Watcher DLC content, Iterator dialogues, ' +
     'Echoes and more from the game Rain World in your browser. Full-text search, view interactive map ' +

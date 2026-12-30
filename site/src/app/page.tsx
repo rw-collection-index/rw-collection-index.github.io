@@ -81,12 +81,12 @@ const Content: React.FC<{ orderer: (pearls: PearlData[]) => any }> = ({ orderer 
             document.head.appendChild(defaultDescriptionMeta);
 
             const defaultTitleElement = document.createElement('title');
-            defaultTitleElement.textContent = 'Rain World Collection Index | Pearls, Broadcasts, Downpour & The Watcher DLC';
+            defaultTitleElement.textContent = 'Rain World Collection Index: Pearls, Broadcasts, Downpour & The Watcher DLC';
             document.head.appendChild(defaultTitleElement);
 
             const defaultOgTitleMeta = document.createElement('meta');
             defaultOgTitleMeta.setAttribute('property', 'og:title');
-            defaultOgTitleMeta.content = 'Rain World Collection Index | Pearls, Broadcasts, Downpour & The Watcher DLC';
+            defaultOgTitleMeta.content = 'Rain World Collection Index: Pearls, Broadcasts, Downpour & The Watcher DLC';
             document.head.appendChild(defaultOgTitleMeta);
 
             const defaultOgDescriptionMeta = document.createElement('meta');
