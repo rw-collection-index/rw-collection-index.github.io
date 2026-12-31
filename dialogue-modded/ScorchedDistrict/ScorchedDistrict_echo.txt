@@ -1,6 +1,6 @@
 name: Seven Strings Above Vicious Wind
 type: echo
-map: region=SD, room=A14, mapSlugcat=white
+map: region=SD, room=A14SKY, mapSlugcat=white, impl=none
 mod: ScorchedDistrict
 
 === transcription: base-slugcats
