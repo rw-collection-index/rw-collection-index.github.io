@@ -211,7 +211,7 @@ const moddedPearlOrder: PearlChapter[] = [
     modChapter("CorrodedPassage", {
         ids: [
             "PQ_P1", "PQ_P2",
-            "MARPQ", "PUPPQ", "PUPPQ1", "PUPPQ2", "PUPPQ3", "SEBPQ", "SMOLDPQ",
+            "LIOPQ", "PUPPQ", "PUPPQ1", "PUPPQ2", "PUPPQ3", "SEBPQ", "TOTPQ",
             "CorrodedPassage_echo"
         ]
     }),

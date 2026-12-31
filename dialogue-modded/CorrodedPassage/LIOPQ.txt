@@ -1,0 +1,21 @@
+internalId: PQ_LIO
+color: #DE4C8A
+type: broadcast
+name: Lio 1
+mod: CorrodedPassage
+map: region=PQ, room=G07, mapSlugcat=spear
+map: region=PQ, room=M04, mapSlugcat=spear
+
+=== transcription: broadcast
+md-sourceDialogue: CorrodedPassage/LIOPQ.txt
+[OUTGOING REQUEST] COMMUNICATIONS MANIFEST
+[[ERROR]] UNABLE TO SEND - Malformed Message Header
+SOURCE NODE TRACE: LTTM_COMM07, FP_COMM03 || DESTINATION: (NULL)unknown group
+MESSAGE CONTENTS:
+Please, Please, Please help
+please
+---
+FATAL EXCEPTION: UNABLE TO RENDER MESSAGE CONTENTS
+INVALID SYMBOL AT LINE 03, SEQUENCE 02.
+LINE 05 MISSING TERMINATING EXPRESSION.
+== ATTEMPTING TO ARCHIVE BROADCAST ==
