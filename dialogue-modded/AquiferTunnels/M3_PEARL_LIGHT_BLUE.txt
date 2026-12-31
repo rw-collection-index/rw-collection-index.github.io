@@ -1,0 +1,13 @@
+internalId: M3_PEARL_LIGHT_BLUE
+color: #add8e6
+secondaryColor: #b0e0e6
+type: pearl
+name: Light Blue
+mod: AquiferTunnels
+map: region=M3, room=porl, mapSlugcat=white
+
+=== transcription: LttM-post-collapse
+md-sourceDialogue: AquiferTunnels/M3_LIGHT_BLUE_PEARL.txt
+Oh you have something you'd like me to read Little Creature?
+This pearl appears to be a layout of an old tunnel network\nbelow me and my neighbor's superstructures that once served as a valve between our two water supplies.
+But please remain careful down there Little Creature, it's likely unstable below.

@@ -305,6 +305,7 @@ export const regions: Record<string, RegionDef> = {
     "IP": { name: "Auxiliary Intake", color: "#137253", image: "modded/AuxiliaryIntake/thumb.webp" },
     "PV": { name: "Preservatory", color: "#91fb95", image: "modded/Preservatory/thumb.webp" },
     "LW": { name: "Lush Mire", color: "#93cbaf", image: "modded/LushMire/thumb.webp" },
+    "M3": { name: "Aquifer Tunnels", color: "#4f8fd6", image: "modded/AquiferTunnels/thumb.webp" },
 };
 
 // speakersColors and transcribersColors are internal only, used by variableDefinitions for string interpolation
@@ -493,6 +494,16 @@ export const mods: Record<string, ModDef> = {
             { title: "Mod Wiki", url: "https://rainworldmods.miraheze.org/wiki/Lush_Mire" },
             { title: "Steam Workshop", url: "https://steamcommunity.com/sharedfiles/filedetails/?id=3014893271" },
             { title: "RainDB", url: "https://andrewfm.github.io/RainDB/#3014893271" },
+        ],
+    },
+    "AquiferTunnels": {
+        name: "Aquifer Tunnels",
+        regions: ["M3"],
+        image: "modded/AquiferTunnels/thumb.webp",
+        links: [
+            { title: "Mod Wiki", url: "https://rainworldmods.miraheze.org/wiki/Aquifer_Tunnels_(RedHarbor71)" },
+            { title: "Steam Workshop", url: "https://steamcommunity.com/sharedfiles/filedetails/?id=3842793401" },
+            { title: "RainDB", url: "https://andrewfm.github.io/RainDB/#3842793401" },
         ],
     },
 };
@@ -685,6 +696,7 @@ export const itemIconColors: Record<string, string> = {
     "LttM-rivulet.png": "#ffffff",
     "LttM-saint.png": "#4b7486",
     "modded/Aqueducts/thumb.webp": "#98a4a9",
+    "modded/AquiferTunnels/thumb.webp": "#0c2ad6",
     "modded/ArchaicFacility/thumb.webp": "#3756bb",
     "modded/AshenBow/thumb.webp": "#283433",
     "modded/AuxiliaryIntake/thumb.webp": "#2a2a2b",

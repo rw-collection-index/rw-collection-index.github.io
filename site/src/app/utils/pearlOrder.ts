@@ -331,6 +331,11 @@ const moddedPearlOrder: PearlChapter[] = [
             "LushMire_echo"
         ]
     }),
+    modChapter("AquiferTunnels", {
+        ids: [
+            "M3_PEARL_LIGHT_BLUE"
+        ]
+    }),
 ];
 
 // pearls from the colored group whose community color name is suppressed in titles (broadcasts excluded)
