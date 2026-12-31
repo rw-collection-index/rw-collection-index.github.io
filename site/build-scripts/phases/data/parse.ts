@@ -201,19 +201,19 @@ function finalizeTranscription(transcriber: Transcriber, globalMetadata: Metadat
     if (transcriber.metadata._clearGlobalMap) {
         transcriber.metadata.map = transcriber.metadata.map || [];
     } else {
-        transcriber.metadata.map = [...new Set([
+        transcriber.metadata.map = Array.from(new Set([
             ...(transcriber.metadata.map || []),
             ...(globalMetadata.map || []),
-        ])];
+        ]));
     }
     if (transcriber.metadata.map && transcriber.metadata.map.length === 0) {
         delete transcriber.metadata.map;
     }
 
-    transcriber.metadata.tags = [...new Set([
+    transcriber.metadata.tags = Array.from(new Set([
         ...(transcriber.metadata.tags || []),
         ...(globalMetadata.tags || []),
-    ])];
+    ]));
 }
 
 export interface ParseOptions {
@@ -258,7 +258,7 @@ export function parseDialogueContent(content: string, options: ParseOptions = {}
                 if (metadata[key] === undefined) metadata[key] = value;
             }
             if (parent.map) metadata.map = [...parent.map, ...metadata.map];
-            if (parent.tags) metadata.tags = [...new Set([...(parent.tags || []), ...metadata.tags])];
+            if (parent.tags) metadata.tags = Array.from(new Set([...(parent.tags || []), ...metadata.tags]));
         } else {
             console.warn(`Warning: Parent ${metadata.inherit} not found in inheritance sources.`);
         }

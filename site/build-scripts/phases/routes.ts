@@ -281,7 +281,7 @@ export function runRoutes(): void {
     const sitemapEntries: Array<{ path: string; lastmod: string }> = [];
 
     const headDate = deployLastmod();
-    const allSourceFiles = [...new Set(datasetPearls.flatMap(({ pearls }) => pearls.map(p => p.sourceFile).filter((s): s is string => !!s)))];
+    const allSourceFiles = Array.from(new Set(datasetPearls.flatMap(({ pearls }) => pearls.map(p => p.sourceFile).filter((s): s is string => !!s))));
     const contentDates = contentHashLastmodMap(allSourceFiles);
     const lastmodFor = (sourceFile?: string) => (sourceFile && contentDates.get(sourceFile)) || headDate;
 

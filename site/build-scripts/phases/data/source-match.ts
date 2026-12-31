@@ -80,11 +80,11 @@ export function createSourceMatcher(decryptedJsonFile: string): SourceMatcher {
 
     const tokenIndex = new Map<string, SourceEntry[]>();
     entries.forEach(entry => {
-        for (const token of entry.tokens) {
+        entry.tokens.forEach(token => {
             let list = tokenIndex.get(token);
             if (!list) tokenIndex.set(token, (list = []));
             list.push(entry);
-        }
+        });
     });
 
     return (rawLines: string[]): string | null => {
@@ -102,14 +102,14 @@ export function createSourceMatcher(decryptedJsonFile: string): SourceMatcher {
 
         if (inputTokens.size > 0) {
             const scores = new Map<SourceEntry, number>();
-            for (const token of inputTokens) {
+            inputTokens.forEach(token => {
                 const matches = tokenIndex.get(token);
                 if (matches) {
                     for (const entry of matches) scores.set(entry, (scores.get(entry) || 0) + 1);
                 }
-            }
+            });
             if (scores.size > 0) {
-                candidates = [...scores.entries()]
+                candidates = Array.from(scores.entries())
                     .sort((a, b) => b[1] - a[1])
                     .slice(0, 25)
                     .map(c => c[0]);
