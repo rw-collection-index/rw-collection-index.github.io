@@ -6,7 +6,6 @@ import { count } from "../../utils/track";
 import { createPortal } from "react-dom";
 import RwShareTextSnippet from "./RwShareTextSnippet";
 import { Button } from "@shadcn/components/ui/button";
-import { generateTintedCanvas } from "../../utils/iconUtils";
 
 interface RwShareTextEditorProps {
     children: ReactNode;
@@ -26,29 +25,27 @@ export const preProcessContent = (text: string) => {
     return "<span class=\"flex gap-1 flex-col\"><span>" + text.replaceAll("\n", "</span><span>") + "</span></span>";
 };
 
-const replaceIconsWithCanvas = async (container: HTMLElement) => {
-    const iconElements = container.querySelectorAll(".rw-icon-container");
+const EXPORT_SCALE = 2;
 
-    for (const iconElement of Array.from(iconElements)) {
-        const type = iconElement.getAttribute("data-type");
-        const color = iconElement.getAttribute("data-color");
-        const width = iconElement.clientWidth;
-        const height = iconElement.clientHeight;
+// html2canvas ignores image-rendering and scales images smoothed, so pixel art images are swapped for canvases already drawn at the export resolution
+const replacePixelArtWithCanvas = (container: HTMLElement) => {
+    container.querySelectorAll("img").forEach(image => {
+        const width = image.clientWidth;
+        const height = image.clientHeight;
+        if (image.style.imageRendering !== "pixelated" || !image.complete || !width || !height) return;
 
-        if (type && width && height) {
-            const canvas = await generateTintedCanvas(type, color, width, height);
+        const canvas = document.createElement("canvas");
+        canvas.width = width * EXPORT_SCALE;
+        canvas.height = height * EXPORT_SCALE;
+        const ctx = canvas.getContext("2d");
+        if (!ctx) return;
+        ctx.imageSmoothingEnabled = false;
+        ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
 
-            iconElement.innerHTML = ""; // Clear the icon content
-
-            // Ensure the canvas matches the original icon's size and position
-            canvas.style.width = `${width}px`;
-            canvas.style.height = `${height}px`;
-            canvas.style.display = "block";
-            canvas.style.verticalAlign = "bottom"; // Align to the bottom
-
-            iconElement.appendChild(canvas); // Add the canvas
-        }
-    }
+        canvas.className = image.className;
+        canvas.style.cssText = image.style.cssText;
+        image.replaceWith(canvas);
+    });
 };
 
 const Controls = ({
@@ -148,13 +145,12 @@ export default function RwShareTextEditor({
         if (snippetElement) {
             const html2canvas = (await import("html2canvas")).default;
 
-            // Replace icons with canvas elements
-            await replaceIconsWithCanvas(snippetElement);
+            replacePixelArtWithCanvas(snippetElement);
 
             // Use html2canvas to capture the element
             html2canvas(snippetElement, {
                 backgroundColor: null,
-                scale: 2,
+                scale: EXPORT_SCALE,
                 logging: true,
                 useCORS: true,
             }).then((canvas) => {

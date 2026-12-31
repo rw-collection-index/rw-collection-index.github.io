@@ -89,6 +89,9 @@ Common Keys:
 - `type`: The primary category. Can be `pearl`, `broadcast`, `echo` or `item`, where `item` is used as a container for any remaining entries that require a custom texture that will not be re-colored automatically.
 - `subType`: If `type: item` is used, the specific texture for the icon (e.g. `hunter`, `spinning-top`) can be specified here.
 - `color`: The hex color code for the entry in case `type: pearl` or `type: broadcast` are used (e.g. `#f6ee53`).
+- `secondaryColor`: An optional second hex color for the icon (e.g. `#e7ffa6`).
+  It is only applied to icons that have a layered atlas next to their sprite, such as `pearl-layered.png` for `pearl.png`, where it colors the overlay layer (the shaded crescent of a pearl).
+  Icons without such an atlas use `color` only.
 - `name`: The display name of the entry (e.g. `Light Yellow`, `Dark Blue 1`).
 - `map`: Defines a map location. Multiple `map` lines can be added. Requires `region`, `room`, `mapSlugcat`. e.g. `region=DM, room=WALL06, mapSlugcat=spear`. Different map implementations may be selected depending on the slugcat or manually via an additional `impl` parameter.
 - `tag`: Comma-separated tags for filtering and information (e.g. `downpour`, `watcher`).

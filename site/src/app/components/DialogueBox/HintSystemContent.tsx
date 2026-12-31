@@ -8,7 +8,7 @@ import { MapLocationPopover } from "../map/MapLocationPopover";
 import { findPearlCategory, PEARL_ORDER_CONFIGS } from "../../utils/pearlOrder";
 import { useAppContext } from "../../context/AppContext";
 import { RwAsset } from "../other/RwAsset";
-import { Tint } from "../../utils/assetUtils";
+import { getEntryIcon } from "../../utils/transcriberUtils";
 
 interface HintSystemContentProps {
     pearl: PearlData;
@@ -117,7 +117,7 @@ export default function HintSystemContent({ pearl, unlockTranscription, transcri
         return <span dangerouslySetInnerHTML={{ __html: renderDialogueLine(line) }} />;
     };
 
-    const iconType = pearl.metadata.type === 'item' ? (pearl.metadata.subType || 'pearl') : pearl.metadata.type;
+    const { asset: entryAsset } = getEntryIcon(pearl);
     const entryName = transcriberData.metadata.name || pearl.metadata.name;
     const superName = pearl.metadata.name !== entryName ? pearl.metadata.name : null;
     const rawSecondary = transcriberData.metadata.transcriberName ?? getSpeakerDef(transcriberData.transcriber).name ?? null;
@@ -129,7 +129,7 @@ export default function HintSystemContent({ pearl, unlockTranscription, transcri
             return (
                 <div className="flex flex-col items-center gap-2">
                     <div className="w-10 h-10">
-                        <RwAsset src={iconType} tint={Tint.mask(pearl.metadata.color)} />
+                        <RwAsset {...entryAsset} />
                     </div>
                     <div className="text-base">
                         {superName && <span className="text-white/40">{superName} - </span>}

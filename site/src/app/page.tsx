@@ -9,7 +9,8 @@ import { AppProvider, useAppContext } from './context/AppContext';
 import { useUrlSync } from './hooks/useUrlSync';
 import { cn } from '@shadcn/lib/utils';
 import { SourceDecrypted } from './utils/speakers';
-import { generateTintedImage } from './utils/iconUtils';
+import { renderAssetCanvas } from './utils/tintedAssets';
+import { getEntryIcon } from './utils/transcriberUtils';
 import { assetUrl } from './utils/assetUtils';
 import { buildRouteMetaFor, initTitleContext } from './routing/routes';
 import { MigrationNoticeDialog } from './components/other/MigrationNoticeDialog';
@@ -19,8 +20,6 @@ const PearlGrid = React.lazy(() => import('./components/PearlGrid/PearlGrid'));
 const DialogueBox = React.lazy(() => import('./components/DialogueBox/DialogueBox').then(module => ({ default: module.DialogueBox })));
 
 const DEFAULT_FAVICON = assetUrl('favicon.svg');
-
-const faviconCache = new Map<string, string>();
 
 const Content: React.FC<{ orderer: (pearls: PearlData[]) => any }> = ({ orderer }) => {
     const isMobile = useIsMobile();
@@ -96,34 +95,27 @@ const Content: React.FC<{ orderer: (pearls: PearlData[]) => any }> = ({ orderer 
         }
 
         // 2. Update Favicon
+        let cancelled = false;
         const debounceTimer = setTimeout(() => {
-            if (selectedPearlData) {
-                const iconType = selectedPearlData.metadata.type === 'item'
-                    ? (selectedPearlData.metadata.subType || 'pearl')
-                    : selectedPearlData.metadata.type;
-                const iconColor = selectedPearlData.metadata.color || null;
-
-                const cacheKey = `${iconType}:${iconColor}`;
-                const cached = faviconCache.get(cacheKey);
-                if (cached) {
-                    updateFavicon(cached);
-                } else {
-                    generateTintedImage(iconType, iconColor)
-                        .then(dataUrl => {
-                            faviconCache.set(cacheKey, dataUrl);
-                            updateFavicon(dataUrl);
-                        })
-                        .catch(err => {
-                            console.warn("Failed to generate composite favicon", err);
-                            updateFavicon(DEFAULT_FAVICON);
-                        });
-                }
-            } else {
+            if (!selectedPearlData) {
                 updateFavicon(DEFAULT_FAVICON);
+                return;
             }
+            const { asset } = getEntryIcon(selectedPearlData);
+            renderAssetCanvas(asset.src, asset.tint, 64)
+                .then(canvas => {
+                    if (!cancelled) updateFavicon(canvas.toDataURL('image/png'));
+                })
+                .catch(err => {
+                    console.warn("Failed to generate composite favicon", err);
+                    if (!cancelled) updateFavicon(DEFAULT_FAVICON);
+                });
         }, 300);
 
-        return () => clearTimeout(debounceTimer);
+        return () => {
+            cancelled = true;
+            clearTimeout(debounceTimer);
+        };
 
     }, [selectedPearlData, selectedTranscriberName]);
 

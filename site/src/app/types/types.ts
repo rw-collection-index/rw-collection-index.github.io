@@ -19,6 +19,7 @@ export interface Dialogue {
         internalId?: string;
         name: string;
         color: string;
+        secondaryColor?: string;
         tags?: string[];
         type?: string;
         subType?: string;
@@ -42,6 +43,7 @@ export interface PearlData {
     metadata: {
         internalId?: string;
         color: string;
+        secondaryColor?: string;
         type: PearlType;
         name: string;
         tags?: string[];

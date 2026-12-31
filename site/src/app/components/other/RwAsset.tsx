@@ -1,9 +1,10 @@
 "use client"
 
-import type { CSSProperties } from "react"
+import { useEffect } from "react"
 import { cn } from "@shadcn/lib/utils"
 import type { GameAsset } from "../../utils/assetUtils"
 import { resolveAssetUrl } from "../../utils/assetUtils"
+import { useTintedAsset } from "../../utils/tintedAssets"
 
 export interface RwAssetProps extends GameAsset {
     alt?: string
@@ -12,43 +13,25 @@ export interface RwAssetProps extends GameAsset {
 }
 
 export function RwAsset({ src, tint, fit = "fill", alt = "", className, onError }: RwAssetProps) {
-    const url = resolveAssetUrl(src)
+    const maskTint = tint?.mode === "mask" ? tint : undefined
+    const tintedUrl = useTintedAsset(src, maskTint)
 
-    const maskSize = fit === "fill" ? "100% 100%" : fit === "contain" ? "contain" : "cover"
-    const objectFit: CSSProperties["objectFit"] = fit === "fill" ? "fill" : fit === "contain" ? "contain" : "cover"
+    useEffect(() => {
+        if (tintedUrl === null) onError?.()
+    }, [tintedUrl, onError])
 
-    if (tint?.mode === "mask") {
+    // a tinted icon stays empty until its image is composited, instead of flashing the untinted sprite
+    if (maskTint) {
         return (
-            <div
-                className={cn("rw-icon-container relative overflow-hidden w-full h-full", className)}
-                data-type={src}
-                data-color={tint.color}
-            >
-                <div
-                    className="absolute inset-0 w-full h-full"
-                    style={{
-                        backgroundColor: tint.color,
-                        maskImage: `url('${url}')`,
-                        WebkitMaskImage: `url('${url}')`,
-                        maskMode: "luminance",
-                        maskComposite: "intersect",
-                        WebkitMaskComposite: "source-in",
-                        maskSize,
-                        WebkitMaskSize: maskSize,
-                        maskPosition: "center",
-                        WebkitMaskPosition: "center",
-                        maskRepeat: "no-repeat",
-                        WebkitMaskRepeat: "no-repeat",
-                        imageRendering: "pixelated",
-                    }}
-                />
-                <img
-                    src={url}
-                    alt={alt}
-                    className="absolute inset-0 w-full h-full opacity-0"
-                    style={{ imageRendering: "pixelated" }}
-                    onError={onError}
-                />
+            <div className={cn("rw-icon-container relative overflow-hidden w-full h-full", className)}>
+                {tintedUrl && (
+                    <img
+                        src={tintedUrl}
+                        alt={alt}
+                        className="absolute inset-0 w-full h-full"
+                        style={{ imageRendering: "pixelated", objectFit: fit }}
+                    />
+                )}
             </div>
         )
     }
@@ -56,10 +39,10 @@ export function RwAsset({ src, tint, fit = "fill", alt = "", className, onError 
     return (
         <div className={cn("relative overflow-hidden w-full h-full", className)}>
             <img
-                src={url}
+                src={resolveAssetUrl(src)}
                 alt={alt}
                 className="absolute inset-0 w-full h-full"
-                style={{ imageRendering: "pixelated", objectFit }}
+                style={{ imageRendering: "pixelated", objectFit: fit }}
                 onError={onError}
             />
         </div>

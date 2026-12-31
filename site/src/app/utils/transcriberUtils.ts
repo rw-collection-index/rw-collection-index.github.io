@@ -21,11 +21,11 @@ export function getLockedColor(pearl: PearlData, transcriber?: Dialogue): string
 
 /**
  * The icon shown for an unlocked entry: the type's asset (item entries use their subType),
- * mask-tinted with the entry color. Shared by the pearl grid and the OG image generator.
+ * mask-tinted with the entry's primary and secondary color. Shared by the pearl grid, the dialogue box, the favicon and the OG image generator.
  */
 export function getEntryIcon(pearl: PearlData): { asset: GameAsset; color: string } {
     const iconType = pearl.metadata.type === 'item' ? (pearl.metadata.subType || 'pearl') : pearl.metadata.type;
-    return { asset: { src: iconType, tint: Tint.mask(pearl.metadata.color) }, color: pearl.metadata.color };
+    return { asset: { src: iconType, tint: Tint.mask(pearl.metadata.color, pearl.metadata.secondaryColor) }, color: pearl.metadata.color };
 }
 
 export function getEffectiveTranscriberName(transcribers: Dialogue[], transcriberName: string, index: number): string {

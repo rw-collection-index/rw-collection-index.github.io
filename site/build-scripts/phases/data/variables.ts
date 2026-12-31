@@ -137,6 +137,7 @@ function createVariableGroupEntry(baseId: string, parsed: ParsedDialogue, group:
 
     if (!resolvedMetadata.name) resolvedMetadata.name = resolvedTranscribers.find(t => t.metadata.name)?.metadata.name;
     if (!resolvedMetadata.color) resolvedMetadata.color = resolvedTranscribers.find(t => t.metadata.color)?.metadata.color;
+    if (!resolvedMetadata.secondaryColor) resolvedMetadata.secondaryColor = resolvedTranscribers.find(t => t.metadata.secondaryColor)?.metadata.secondaryColor;
     if (!resolvedMetadata.subType) resolvedMetadata.subType = resolvedTranscribers.find(t => t.metadata.subType)?.metadata.subType;
 
     if (!resolvedMetadata.tags || resolvedMetadata.tags.length === 0) {

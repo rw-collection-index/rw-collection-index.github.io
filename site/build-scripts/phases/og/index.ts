@@ -30,6 +30,7 @@ import {
 } from '../../../src/app/routing/routes';
 import type { Dialogue, PearlData } from '../../../src/app/types/types';
 import { getEntryIcon, getTranscriberIcon } from '../../../src/app/utils/transcriberUtils';
+import { layeredAssetSrc } from '../../../src/app/utils/assetUtils';
 import { type ContentBlock, extractContent } from '../../../src/app/utils/dialogueParsing';
 import { decodeEntities, iconFilePath, registerFonts } from './toolkit';
 import { type CardBadges, type CardInput, DEFAULT_DESIGN_NAME, type Design, getDesign } from './designs';
@@ -97,7 +98,9 @@ function statSignature(file: string): string {
 
 /** Every image file a card draws, so the cache key changes when any of them is edited. */
 function cardAssetFiles(pearl: PearlData, transcriber: Dialogue | null, blocks: ContentBlock[], badges: CardBadges): string[] {
-    const srcs = [getEntryIcon(pearl).asset.src];
+    const entryAsset = getEntryIcon(pearl).asset;
+    const srcs = [entryAsset.src];
+    if (entryAsset.tint?.mode === 'mask' && entryAsset.tint.secondaryColor) srcs.push(layeredAssetSrc(entryAsset.src));
     if (transcriber) srcs.push(getTranscriberIcon(transcriber, pearl).asset.src);
     for (const block of blocks) if (block.kind === 'image') srcs.push(block.path);
     for (const cluster of [badges.left, badges.center, badges.right]) {
@@ -116,6 +119,7 @@ function cacheKey(design: Design, input: CardInput): string {
         internalId: input.pearl.metadata.internalId ?? null,
         title: input.title,
         color: input.pearl.metadata.color,
+        secondaryColor: input.pearl.metadata.secondaryColor ?? null,
         transcriber: input.transcriber?.transcriber ?? null,
         transcriberName: input.transcriberName,
         blocks: input.blocks,
