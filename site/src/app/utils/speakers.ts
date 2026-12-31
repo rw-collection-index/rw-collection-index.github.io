@@ -306,6 +306,7 @@ export const regions: Record<string, RegionDef> = {
     "PV": { name: "Preservatory", color: "#91fb95", image: "modded/Preservatory/thumb.webp" },
     "LW": { name: "Lush Mire", color: "#93cbaf", image: "modded/LushMire/thumb.webp" },
     "M3": { name: "Aquifer Tunnels", color: "#4f8fd6", image: "modded/AquiferTunnels/thumb.webp" },
+    "AH": { name: "Abyssal Hollow", color: "#7fa3b0", image: "modded/AbyssalHollow/thumb.webp" },
 };
 
 // speakersColors and transcribersColors are internal only, used by variableDefinitions for string interpolation
@@ -506,6 +507,16 @@ export const mods: Record<string, ModDef> = {
             { title: "RainDB", url: "https://andrewfm.github.io/RainDB/#3842793401" },
         ],
     },
+    "AbyssalHollow": {
+        name: "Abyssal Hollow",
+        regions: ["AH"],
+        image: "modded/AbyssalHollow/thumb.webp",
+        links: [
+            { title: "Mod Wiki", url: "https://rainworldmods.miraheze.org/wiki/Abyssal_Hollow" },
+            { title: "Steam Workshop", url: "https://steamcommunity.com/sharedfiles/filedetails/?id=3836124699" },
+            { title: "RainDB", url: "https://andrewfm.github.io/RainDB/#3836124699" },
+        ],
+    },
 };
 
 // SECTION: utility
@@ -696,6 +707,7 @@ export const itemIconColors: Record<string, string> = {
     "LttM-rivulet.png": "#ffffff",
     "LttM-saint.png": "#4b7486",
     "modded/Aqueducts/thumb.webp": "#98a4a9",
+    "modded/AbyssalHollow/thumb.webp": "#13151f",
     "modded/AquiferTunnels/thumb.webp": "#0c2ad6",
     "modded/ArchaicFacility/thumb.webp": "#3756bb",
     "modded/AshenBow/thumb.webp": "#283433",

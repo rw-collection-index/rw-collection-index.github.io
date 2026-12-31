@@ -336,6 +336,11 @@ const moddedPearlOrder: PearlChapter[] = [
             "M3_PEARL_LIGHT_BLUE"
         ]
     }),
+    modChapter("AbyssalHollow", {
+        ids: [
+            "AH_ZDSI"
+        ]
+    }),
 ];
 
 // pearls from the colored group whose community color name is suppressed in titles (broadcasts excluded)

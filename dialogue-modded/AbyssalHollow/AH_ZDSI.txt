@@ -1,0 +1,24 @@
+internalId: AH_ZDSI
+color: #000e27
+secondaryColor: #5eff00
+type: pearl
+name: ZDSI
+mod: AbyssalHollow
+map: region=AH, room=seav2, mapSlugcat=white
+
+=== transcription: FP-artificer
+md-sourceDialogue: AbyssalHollow/AH_ZDSI-Artificer.txt
+This is a blueprint of a purposed organism. It's unlike anything I've seen before.
+Hmm...
+Where did you find this?
+...
+It's signed. "ZDSI". I think I've heard that name before, but I don't know much else.
+Interesting.
+
+=== transcription: LttM-post-collapse
+md-sourceDialogue: AbyssalHollow/AH_ZDSI.txt
+This is a blueprint for some kind of purposed organism.
+It's a large, dark creature with a similar body shape to you, little creature, covered in red frills.\nIt appears to be some kind of hybrid between your species and another.
+It's signed "ZDSI". I'm not familiar with who that is.
+Where did you find this, little creature? Must have been pretty far away if it's from someone I haven't heard of.
+I wonder what it's for.
