@@ -324,6 +324,12 @@ const moddedPearlOrder: PearlChapter[] = [
             "DrainageSystemPlus"
         ]
     }),
+    modChapter("LushMire", {
+        ids: [
+            "LW_Tower", "LW_Grotto", "LW_Coast",
+            "LushMire_echo"
+        ]
+    }),
 ];
 
 // pearls from the colored group whose community color name is suppressed in titles (broadcasts excluded)

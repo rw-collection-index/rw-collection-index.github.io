@@ -1,0 +1,42 @@
+name: Echo
+type: echo
+mod: LushMire
+info: This echo was written for version 1.5, therefore the game does no longer recognize the slugcat variants and does not account for DLC or modded slugcats.
+
+=== transcription: survivor
+md-map: region=LW, room=F13, mapSlugcat=white
+md-sourceDialogue: LushMire/echoConv.txt
+Hello little creature.\nWhat brings you to these gardens?
+When I still had my senses, I would lie in this very place, pondering what I was.
+Do you know what you are? Does your existence trouble you as much as mine troubled me?
+For you are alone, lost in this strange land.\nLooking for answers but finding only more questions.
+However, I envy your being, for discovery is a gift. What wonders lie beyond our horizons?
+Yet no matter how far you travel beyond these emerald hills, the cycle will continue.
+
+=== transcription: monk
+md-map: region=LW, room=F13, mapSlugcat=yellow
+md-sourceDialogue: LushMire/echoConv.txt
+Hello little creature.\nWhat brings you to these gardens?
+When I still had my senses, I would lie in this very place, pondering what I was.
+Do you know what you are? Does your existence trouble you as much as mine troubled me?
+For you are balanced in mind and soft of heart. 
+Then why do you linger? Are you searching for another?\nI'm afraid what you seek cannot be found here.
+So look elsewhere, lest you lose yourself amongst the swaying fronds.
+
+=== transcription: hunter
+md-map: region=LW, room=F13, mapSlugcat=red
+md-sourceDialogue: LushMire/echoConv.txt
+Hello little creature.\nWhat brings you to these gardens?
+When I still had my senses, I would lie in this very place, pondering what I was.
+Do you know what you are? Does your existence trouble you as much as mine troubled me?
+For you are imbalanced, with discordance in your heart.\nIt must be difficult, to live in a world which despises those that do not belong.
+Yet in you I see a purpose.\nHow far have you traveled to reach these emerald hills?
+Your journey is coming to an end. I hope you arrive at the destination you seek.
+
+=== transcription: echo
+md-transcriberName: Other campaigns
+md-map: region=LW, room=F13, mapSlugcat=gourmand
+md-sourceDialogue: LushMire/echoConv.txt
+Hello little creature.\nWhat brings you to these gardens?
+When I still had my senses, I would lie in this very place, pondering what I was.
+Do you know what you are? Does your existence trouble you as much as mine troubled me?

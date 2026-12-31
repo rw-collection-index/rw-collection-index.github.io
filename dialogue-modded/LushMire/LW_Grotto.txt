@@ -1,0 +1,13 @@
+internalId: LW_Grotto
+color: #0066cc
+secondaryColor: #4acfd9
+type: pearl
+name: Grotto
+mod: LushMire
+map: region=LW, room=E17, mapSlugcat=white
+
+=== transcription: LttM-post-collapse
+md-sourceDialogue: LushMire/LW_2.txt
+It appears to be a ticket for a nearby relaxation spot. According to the ticket, it had lots of beautiful flora in its gardens.
+While many of my creators were content with modifying species to suit their needs, some fervently believed that natural life was sacred.\nTheir beliefs were a rather small minority, and I doubt they approved of my creation.
+Tickets like this one would have been very expensive back then, although I doubt this data pearl has value to any creature presently.\nAside from those curious scavengers that is.

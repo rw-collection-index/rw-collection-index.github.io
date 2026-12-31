@@ -167,6 +167,10 @@ export const speakers: Record<string, SpeakerDef> = {
     "saint": { name: "Saint", transcriberColor: "#aaf156", asset: { src: "saint" } },
     "artificer": { name: "Artificer", transcriberColor: "#70233c", asset: { src: "artificer" } },
     "spearmaster": { name: "Spearmaster", transcriberColor: "#4f2e69" },
+    "survivor": { name: "Survivor", transcriberColor: "#ffffff", asset: { src: "survivor" } },
+    "monk": { name: "Monk", transcriberColor: "#ffff73", asset: { src: "monk" } },
+    "hunter": { name: "Hunter", transcriberColor: "#ff7373", asset: { src: "hunter" } },
+    "echo": { name: "Echo", transcriberColor: "#f3c159", asset: { src: "echo" } },
     "FA": { asset: { src: "FA" } },
     "NSS": { asset: { src: "iterator-any" } },
     "UI": { asset: { src: "modded/unparalleled-innocence" } },
@@ -294,6 +298,7 @@ export const regions: Record<string, RegionDef> = {
     "QL": { name: "Ashen Bow", color: "#88b0a5", image: "modded/AshenBow/thumb.webp" },
     "IP": { name: "Auxiliary Intake", color: "#137253", image: "modded/AuxiliaryIntake/thumb.webp" },
     "PV": { name: "Preservatory", color: "#91fb95", image: "modded/Preservatory/thumb.webp" },
+    "LW": { name: "Lush Mire", color: "#93cbaf", image: "modded/LushMire/thumb.webp" },
 };
 
 // speakersColors and transcribersColors are internal only, used by variableDefinitions for string interpolation
@@ -472,6 +477,16 @@ export const mods: Record<string, ModDef> = {
             { title: "Mod Wiki", url: "https://rainworldmods.miraheze.org/wiki/Drainage_System_Plus" },
             { title: "Steam Workshop", url: "https://steamcommunity.com/sharedfiles/filedetails/?id=2993225799" },
             { title: "RainDB", url: "https://andrewfm.github.io/RainDB/#2993225799" },
+        ],
+    },
+    "LushMire": {
+        name: "Lush Mire",
+        regions: ["LW"],
+        image: "modded/LushMire/thumb.webp",
+        links: [
+            { title: "Mod Wiki", url: "https://rainworldmods.miraheze.org/wiki/Lush_Mire" },
+            { title: "Steam Workshop", url: "https://steamcommunity.com/sharedfiles/filedetails/?id=3014893271" },
+            { title: "RainDB", url: "https://andrewfm.github.io/RainDB/#3014893271" },
         ],
     },
 };
@@ -678,6 +693,7 @@ export const itemIconColors: Record<string, string> = {
     "modded/GrayUrban/thumb.webp": "#66676f",
     "modded/HangingGardens/thumb.webp": "#eef4f0",
     "modded/LuminousCove/thumb.webp": "#2d4d5d",
+    "modded/LushMire/thumb.webp": "#274f39",
     "modded/MossFields/thumb.webp": "#44161d",
     "modded/Necropolis/thumb.webp": "#330f05",
     "modded/nsh.png": "#ffffff",

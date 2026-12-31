@@ -1,0 +1,19 @@
+internalId: LW_Tower
+color: #0c6e38
+secondaryColor: #7bb5ac
+type: pearl
+name: Tower
+mod: LushMire
+map: region=LW, room=B10, mapSlugcat=white
+
+=== transcription: LttM-post-collapse
+md-sourceDialogue: LushMire/LW_1.txt
+It appears to be a classified transcript of a conversation. I doubt it’s owners would mind if I read it out loud.
+“What are the findings of your research?”
+“I’m afraid they are rather grim.\n We’ve discovered approximately 27 leaks from the local piping cluster spilling chemically saturated liquids into this industrial valley.”
+“I fail to see the problem.\n With routine maintenance, the risk of the valley flooding is minimal.”
+“It is not the flooding that is the issue.\n Rather, the data suggests that if the chemicals were to reach the little remaining wild plant life,\n it would cause a bloom of vegetation so intense that the infrastructure here would be unrepairable.”
+“I see. These findings are troubling.”
+“What do you suggest we do with this knowledge?”
+“For now, I think it is best for us to keep silent on this issue.\n We do not need to spread panic, and the likelihood of this scenario occuring is minor.”
+“Understood.”
