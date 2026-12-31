@@ -2,7 +2,7 @@ internalId: PQ_SMOLD
 color: #E55137
 type: broadcast
 name: Smold 1
-map: impl=none, region=PQ, room=A11, mapSlugcat=spear
+map: region=PQ, room=A11, mapSlugcat=spear
 mod: CorrodedPassage
 
 === transcription: broadcast

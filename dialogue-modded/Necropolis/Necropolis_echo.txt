@@ -1,6 +1,6 @@
 name: Echo
 type: echo
-map: impl=none, region=NP, room=dustgarden, mapSlugcat=artificer
+map: region=NP, room=dustgarden, mapSlugcat=artificer
 info: The Echo in Necropolis is only available to Seer, has no dialogue as Seer is unable to have the mark at the time of visiting.
 mod: Necropolis
 

@@ -3,7 +3,7 @@ color: #fac100
 secondaryColor: #c9b983
 type: pearl
 name: Inauguration
-map: region=EU, room=B12, mapSlugcat=white, impl=none
+map: region=EU, room=B12, mapSlugcat=white
 mod: LuminousCove
 
 === transcription: chasing-wind

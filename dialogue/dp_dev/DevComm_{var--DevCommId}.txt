@@ -1302,7 +1302,7 @@ Andrew: You would just see its spindly legs coming up from out of the pit to try
 Andrew: In an old halloween teaser, we actually shared a spooky image of this thing's legs peeking up from the bottom of the\nscreen, but I don't think anyone realized it, or thought those were anything more than some plants or roots or something.
 
 === transcription: broadcast
-md-map: region=SH, room=GOR01, mapSlugcat=white
+md-map: region=SH, room=GOR01, mapSlugcat=gourmand
 md-color: #593699
 md-var-DevCommId: Defining_Gourmand_and_Community_Theories
 md-name: Defining Gourmand and Community Theories
@@ -1571,7 +1571,7 @@ Norgad: I bodged together an entire 3D parallax system including depth of field 
 Norgad: ;v;
 
 === transcription: broadcast
-md-map: region=UW, room=D01, mapSlugcat=saint
+md-map: region=UW, room=D01, mapSlugcat=white
 md-color: #886b57
 md-var-DevCommId: Saint_Sharing_The_Rot
 md-name: Saint Sharing The Rot
@@ -1582,7 +1582,7 @@ Andrew: RM was going to be structured into a mix of heavily water-based rooms, f
 Andrew: And then normal rooms that were so packed with corruption that you could only navigate it with Saint's tongue...
 
 === transcription: broadcast
-md-map: region=UW, room=D07, mapSlugcat=saint
+md-map: region=UW, room=D07, mapSlugcat=white
 md-color: #886b57
 md-var-DevCommId: No_Secrets_for_You
 md-name: No Secrets for You
@@ -1613,7 +1613,7 @@ Andrew: Nighttime becomes a new threat as well, as all of the daytime creatures 
 Andrew: Metropolis is especially dangerous at night, as all of the elite guards come out to patrol. But this can also be a\nreward for a skilled player who managed to survive that long, as you can snatch some really deadly weaponry from them!
 
 === transcription: broadcast
-md-map: region=UW, room=J01, mapSlugcat=saint
+md-map: region=UW, room=J01, mapSlugcat=white
 md-color: #886b57
 md-var-DevCommId: The_Judge
 md-name: The Judge

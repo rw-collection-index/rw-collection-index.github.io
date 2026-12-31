@@ -3,7 +3,7 @@ type: echo
 mod: CorrodedPassage
 
 === transcription: saint
-md-map: region=PQ, room=PQ_F01SAINT, mapSlugcat=saint, impl=none
+md-map: region=PQ, room=PQ_F01SAINT, mapSlugcat=saint
 In the end, I truly had no meaning.
 The world won't remember me. Everything that made what\nwe know up is now gone. Lost to time.
 And yet... That truly is everything.
@@ -13,8 +13,8 @@ In the end, I truly had no meaning!\nI was free to do as I pleased!
 Embrace the nothingness, little one!\nFor you are everything!
 
 === transcription: artificer
-md-map: region=PQ, room=E01, mapSlugcat=artificer, impl=none
-md-map: region=PQ, room=E03, mapSlugcat=artificer, impl=none
+md-map: region=PQ, room=E01, mapSlugcat=artificer
+md-map: region=PQ, room=E03, mapSlugcat=artificer
 You hold a purpose.
 And yet... Does it make you feel any better?
 Raw anger, a cruel lust for violence.
@@ -24,8 +24,8 @@ We aren't born for a reason. Our existance is meaningless,\nand in the big cycle
 So do whatever you please. Break free from your mortal bindings, my friend.\nGo after the goal that fuels your heart.
 
 === transcription: spearmaster
-md-map: region=PQ, room=E01, mapSlugcat=spear, impl=none
-md-map: region=PQ, room=E03, mapSlugcat=spear, impl=none
+md-map: region=PQ, room=E01, mapSlugcat=spear
+md-map: region=PQ, room=E03, mapSlugcat=spear
 You hold a purpose.
 You weren't made out of nothing.\nEvery part of your organism was designed with a goal in mind.
 There were no random factors involved in your creation.\nYou exist for a reason.
@@ -37,8 +37,8 @@ You cannot talk. And yet I know...
 I... understand, little creature. Thank you.
 
 === transcription: base-slugcats
-md-map: region=PQ, room=E01, mapSlugcat=spear, impl=none
-md-map: region=PQ, room=E03, mapSlugcat=spear, impl=none
+md-map: region=PQ, room=E01, mapSlugcat=spear
+md-map: region=PQ, room=E03, mapSlugcat=spear
 Why are you here, little one?
 What holds you tethered to this world?\nIs it the comfort of your own flesh? Or the fear of letting go of it?
 I was once just like you. A creature stuck inside my own mortality.

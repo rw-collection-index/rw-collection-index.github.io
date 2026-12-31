@@ -3,7 +3,7 @@ color: #e80e0e
 secondaryColor: #e02d2d
 type: pearl
 name: Poem
-map: impl=none, region=GU, room=IC01, mapSlugcat=white
+map: region=GU, room=IC01, mapSlugcat=white
 mod: GrayUrban
 
 === transcription: chasing-wind

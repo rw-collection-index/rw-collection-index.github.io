@@ -3,7 +3,7 @@ color: #aac8ff
 secondaryColor: #f8bfff
 type: pearl
 name: Radio Spire Top
-map: impl=none, region=QL, room=grove, mapSlugcat=white
+map: region=QL, room=grove, mapSlugcat=white
 mod: AshenBow
 
 === transcription: LttM-post-collapse

@@ -3,7 +3,7 @@ color: #89ecda
 secondaryColor: #eeeeee
 type: pearl
 name: Lava
-map: region=FR, room=TP32, mapSlugcat=white
+map: region=FR, room=TP32, mapSlugcat=white, impl=none
 mapInfo: I was unable to locate this room.
 mod: FarShore
 

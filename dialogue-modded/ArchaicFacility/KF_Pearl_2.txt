@@ -3,7 +3,7 @@ color: #16d1db
 secondaryColor: #0c7075
 type: pearl
 name: Weaver
-map: impl=none, region=KF, room=mossycoast03, mapSlugcat=white
+map: region=KF, room=mossycoast03, mapSlugcat=white
 mod: ArchaicFacility
 
 === transcription: chasing-wind-gourmand

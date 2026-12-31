@@ -3,7 +3,7 @@ type: echo
 mod: AshenBow
 
 === transcription: saint
-md-map: impl=none, region=QL, room=spire, mapSlugcat=saint
+md-map: region=QL, room=spire, mapSlugcat=saint
 Ah, the irony is not lost on me, creature.
 I wished to grasp the stars.\nYet still, I attempted to dive downwards.
 The very proof of my longing is what you see before you.
@@ -12,7 +12,7 @@ How unfortunate it only occurred after we left.
 You might understand.\nYou too appear bound to this world.
 
 === transcription: base-slugcats
-md-map: impl=none, region=QL, room=spire, mapSlugcat=white
+md-map: region=QL, room=spire, mapSlugcat=white
 Ah, the irony is not lost on me, creature.
 I wished to grasp the stars.\nYet still, I attempted to dive downwards.
 The very proof of my longing is what you see before you.

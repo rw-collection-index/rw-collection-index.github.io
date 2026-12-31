@@ -3,7 +3,7 @@ color: #438150
 secondaryColor: #5abf6f
 type: pearl
 name: Passage 2
-map: region=PQ, room=D05, mapSlugcat=white, impl=none
+map: region=PQ, room=D05, mapSlugcat=white
 mod: CorrodedPassage
 
 === transcription: FP-artificer

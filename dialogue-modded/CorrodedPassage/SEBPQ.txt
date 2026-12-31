@@ -2,7 +2,7 @@ internalId: PQ_SEB
 color: #7E7B52
 type: broadcast
 name: Seb 1
-map: impl=none, region=PQ, room=C11, mapSlugcat=spear
+map: region=PQ, room=C11, mapSlugcat=spear
 mod: CorrodedPassage
 
 === transcription: broadcast

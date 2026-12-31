@@ -3,7 +3,7 @@ color: #14112b
 secondaryColor: #5648c2
 type: pearl
 name: Deep
-map: impl=none, region=OA, room=A74, mapSlugcat=white
+map: region=OA, room=A74, mapSlugcat=white
 mod: Aqueducts
 
 === transcription: LttM-post-collapse

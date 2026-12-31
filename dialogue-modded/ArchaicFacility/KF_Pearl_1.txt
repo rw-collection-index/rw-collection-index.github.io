@@ -3,7 +3,7 @@ color: #a72020
 secondaryColor: #cfb5b5
 type: pearl
 name: Gutter
-map: impl=none, region=KF, room=struts08, mapSlugcat=white
+map: region=KF, room=struts08, mapSlugcat=white
 mod: ArchaicFacility
 
 === transcription: chasing-wind-spearmaster

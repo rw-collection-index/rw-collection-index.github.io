@@ -93,7 +93,9 @@ Common Keys:
   It is only applied to icons that have a layered atlas next to their sprite, such as `pearl-layered.png` for `pearl.png`, where it colors the overlay layer (the shaded crescent of a pearl).
   Icons without such an atlas use `color` only.
 - `name`: The display name of the entry (e.g. `Light Yellow`, `Dark Blue 1`).
-- `map`: Defines a map location. Multiple `map` lines can be added. Requires `region`, `room`, `mapSlugcat`. e.g. `region=DM, room=WALL06, mapSlugcat=spear`. Different map implementations may be selected depending on the slugcat or manually via an additional `impl` parameter.
+- `map`: Defines a map location. Multiple `map` lines can be added. Requires `region`, `room`, `mapSlugcat`. e.g. `region=DM, room=WALL06, mapSlugcat=spear`.
+  The link goes to the first interactive map that has the region for that slugcat (see [`mapUtils.ts`](../site/src/app/utils/mapUtils.ts)), entries without a matching map show no link.
+  An additional `impl` parameter forces a specific map by its key, or removes the link with `impl=none`, e.g. when the room does not exist on the map.
 - `tag`: Comma-separated tags for filtering and information (e.g. `downpour`, `watcher`).
 - `info`: A general-purpose informational note displayed with the entry on title hover.
 - `inherit`: The ID of another entry file to inherit global metadata from. See [Advanced Syntax](#advanced-syntax) for details.

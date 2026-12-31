@@ -3,7 +3,7 @@ color: #2dbd2d
 secondaryColor: #99bf99
 type: pearl
 name: High
-map: impl=none, region=OA, room=A45, mapSlugcat=white
+map: region=OA, room=A45, mapSlugcat=white
 mod: Aqueducts
 
 === transcription: LttM-post-collapse
