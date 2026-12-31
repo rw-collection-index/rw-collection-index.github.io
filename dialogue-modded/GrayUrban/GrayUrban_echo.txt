@@ -1,6 +1,6 @@
 name: Eleven Bone Splinters, Buried Rivers
 type: echo
-map: impl=none, region=GU, room=OD04, mapSlugcat=artificer
+map: region=GU, room=OD04, mapSlugcat=white
 mod: GrayUrban
 
 === transcription: base-slugcats

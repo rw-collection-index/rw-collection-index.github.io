@@ -1,0 +1,1 @@
+cd src/app/utils/grammar && java -jar "%USERPROFILE%/Downloads/antlr-4.13.2-complete.jar" -Dlanguage=TypeScript -visitor -no-listener SaveUnlock.g4

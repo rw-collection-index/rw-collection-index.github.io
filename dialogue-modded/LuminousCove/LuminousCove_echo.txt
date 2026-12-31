@@ -1,6 +1,6 @@
 name: Echo
 type: echo
-map: region=EU, room=A04, mapSlugcat=saint, impl=none
+map: region=EU, room=A04, mapSlugcat=white
 mod: LuminousCove
 
 === transcription: base-slugcats

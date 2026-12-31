@@ -3,16 +3,17 @@ color: #2f1d49
 secondaryColor: #603b96
 type: pearl
 name: Spire
-map: region=TM, room=A01, mapSlugcat=white
 mod: TheMast
 
 === transcription: FP-artificer
+md-map: region=TM, room=A01spear, mapSlugcat=artificer
 md-sourceDialogue: TheMast/TM_Spire-Artificer.txt
 I see, a log from the local transmission node. The inbound service has been out\nof commission for some time, but this one seems to have slipped through my...
 Ah.
 I will not be discussing the contents of this pearl. I'd rather not remember such things.
 
 === transcription: LttM-pre-collapse
+md-map: region=TM, room=A01spear, mapSlugcat=spear
 md-sourceDialogue: TheMast/TM_Spire-Spear.txt
 This pearl contains an automated systems log of a dish on the local transmission spire.\nIt must have been quite a climb to retrieve this, little one!
 These spires were constructed as one of the many megaprojects of the void fluid revolution. As with many of these projects, the\nunique capabilities of the substance prompted much excitement and innovation, leading to countless ventures of... varying success.
@@ -25,6 +26,7 @@ I've been unable to access this particular transmission node for quite some time
 I've been seeing far too many of those myself in recent times...
 
 === transcription: LttM-post-collapse
+md-map: region=TM, room=A01, mapSlugcat=white
 md-sourceDialogue: TheMast/TM_Spire.txt
 This pearl is weathered, and the data it contains appears to be somewhat corrupted. I will try as best I can to decipher it.
 ...

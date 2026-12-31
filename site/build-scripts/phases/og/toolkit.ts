@@ -12,7 +12,8 @@ import * as path from 'path';
 import { type Canvas, createCanvas, GlobalFonts, type Image, loadImage, type SKRSContext2D } from '@napi-rs/canvas';
 
 import { PUBLIC_DIR, PUBLIC_IMG_DIR, SITE_DIR } from '../../lib/config';
-import type { GameAsset } from '../../../src/app/utils/assetUtils';
+import { type GameAsset, layeredAssetSrc } from '../../../src/app/utils/assetUtils';
+import { drawTintedAtlas } from '../../../src/app/utils/tintAtlas';
 import type { Dialogue, PearlData } from '../../../src/app/types/types';
 import { getEntryIcon, getTranscriberIcon } from '../../../src/app/utils/transcriberUtils';
 
@@ -98,21 +99,28 @@ async function loadIcon(src: string): Promise<Image | null> {
     return img;
 }
 
-/** Paint a solid colour through the icon's luminance, matching RwAsset's mask mode. */
-function maskFill(ctx: Ctx, w: number, h: number, hex: string): void {
-    const id = ctx.getImageData(0, 0, w, h);
-    const d = id.data;
-    const r = parseInt(hex.slice(1, 3), 16);
-    const g = parseInt(hex.slice(3, 5), 16);
-    const b = parseInt(hex.slice(5, 7), 16);
-    for (let i = 0; i < d.length; i += 4) {
-        const lum = (0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2]) / 255;
-        d[i] = r;
-        d[i + 1] = g;
-        d[i + 2] = b;
-        d[i + 3] = Math.round(d[i + 3] * lum);
-    }
-    ctx.putImageData(id, 0, 0);
+const HEX_COLOR = /^#[0-9a-fA-F]{6}$/;
+
+/**
+ * The asset at its native size, tinted like the app does: the natural image, or its tinted atlas cells flattened into one.
+ * A secondary colour draws from the asset's layered atlas when that file exists, otherwise only the primary colour is used.
+ * Entries whose colour is not a hex colour ("None") keep the natural icon.
+ */
+async function nativeSprite(asset: GameAsset): Promise<Image | Canvas | null> {
+    const tint = asset.tint?.mode === 'mask' && HEX_COLOR.test(asset.tint.color) ? asset.tint : undefined;
+    if (!tint) return loadIcon(asset.src);
+
+    const layered = HEX_COLOR.test(tint.secondaryColor ?? '') ? await loadIcon(layeredAssetSrc(asset.src)) : null;
+    const atlas = layered ?? await loadIcon(asset.src);
+    if (!atlas) return null;
+    const colors = layered ? [tint.color, tint.secondaryColor] : [tint.color];
+    const width = atlas.width / colors.length;
+
+    const work = createCanvas(atlas.width, atlas.height);
+    drawTintedAtlas(work.getContext('2d'), atlas, width, atlas.height, colors);
+    const cell = createCanvas(width, atlas.height);
+    colors.forEach((_, i) => cell.getContext('2d').drawImage(work, i * width, 0, width, atlas.height, 0, 0, width, atlas.height));
+    return cell;
 }
 
 /**
@@ -121,7 +129,7 @@ function maskFill(ctx: Ctx, w: number, h: number, hex: string): void {
  * Returns null when the icon file is missing, so the layout can simply skip it.
  */
 export async function sprite(asset: GameAsset, size: number): Promise<Canvas | null> {
-    const img = await loadIcon(asset.src);
+    const img = await nativeSprite(asset);
     if (!img) return null;
     const c = createCanvas(size, size);
     const ctx = c.getContext('2d');
@@ -132,8 +140,6 @@ export async function sprite(asset: GameAsset, size: number): Promise<Canvas | n
     const w = img.width * scale;
     const h = img.height * scale;
     ctx.drawImage(img, (size - w) / 2, (size - h) / 2, w, h);
-    // Mask-recolour only when the entry has a real colour; entries with "None" (or any non-hex) keep the natural icon, as the app does.
-    if (asset.tint?.mode === 'mask' && /^#[0-9a-fA-F]{6}$/.test(asset.tint.color)) maskFill(ctx, size, size, asset.tint.color);
     return c;
 }
 

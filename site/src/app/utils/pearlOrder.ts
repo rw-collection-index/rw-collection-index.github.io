@@ -211,7 +211,7 @@ const moddedPearlOrder: PearlChapter[] = [
     modChapter("CorrodedPassage", {
         ids: [
             "PQ_P1", "PQ_P2",
-            "MARPQ", "PUPPQ", "PUPPQ1", "PUPPQ2", "PUPPQ3", "SEBPQ", "SMOLDPQ",
+            "LIOPQ", "PUPPQ", "PUPPQ1", "PUPPQ2", "PUPPQ3", "SEBPQ", "TOTPQ",
             "CorrodedPassage_echo"
         ]
     }),
@@ -253,6 +253,7 @@ const moddedPearlOrder: PearlChapter[] = [
             {
                 name: "Other",
                 ids: [
+                    "CW_Pearl_1",
                     "CW_Moon_BigGoldenPearl",
                     "ChasingWind_echo",
                 ]
@@ -316,12 +317,28 @@ const moddedPearlOrder: PearlChapter[] = [
     }),
     modChapter("AuxiliaryIntake", {
         ids: [
-            "IPLower", "IPUpper"
+            "IP1", "IP2"
         ]
     }),
     modChapter("DrainageSystemPlus", {
         ids: [
             "DrainageSystemPlus"
+        ]
+    }),
+    modChapter("LushMire", {
+        ids: [
+            "LW_Tower", "LW_Grotto", "LW_Coast",
+            "LushMire_echo"
+        ]
+    }),
+    modChapter("AquiferTunnels", {
+        ids: [
+            "M3_PEARL_LIGHT_BLUE"
+        ]
+    }),
+    modChapter("AbyssalHollow", {
+        ids: [
+            "AH_ZDSI"
         ]
     }),
 ];

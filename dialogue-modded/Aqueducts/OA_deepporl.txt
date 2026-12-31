@@ -3,11 +3,11 @@ color: #14112b
 secondaryColor: #5648c2
 type: pearl
 name: Deep
-map: impl=none, region=OA, room=A74, mapSlugcat=white
+map: region=OA, room=A74, mapSlugcat=white
 mod: Aqueducts
 
 === transcription: LttM-post-collapse
-md-sourceDialogue: ScorchedDistrict/deep.txt
+md-sourceDialogue: Aqueducts/deep.txt
 Its covered in a thick layer of dirt and some kind of organic grease, let me wipe it off.
 ...\nThere we go.
 This pearl appears to be covered in gnashes and some strange kind of bite marks\na repeating pattern of 4 different rows of numerous sharp and tiny teeth, must be at least 200 teeth per row.\nPerhaps this pearl was eaten and swallowed whole by something.\nHowever the apparent teeth pattern is not possessed by any beast i know of.

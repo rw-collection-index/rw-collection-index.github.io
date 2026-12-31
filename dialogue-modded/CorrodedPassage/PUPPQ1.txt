@@ -3,21 +3,20 @@ color: #5CD4A1
 type: broadcast
 name: Pup 2
 info: PUPPQ1, PUPPQ2 and PUPPQ3 are part of a sequence (PQ_PUP).\nThe broadcast locations can be viewed in any order and the sequence will play in the same way.
-map: impl=none, region=PQ, room=C14, mapSlugcat=spear
-map: impl=none, region=PQ, room=D03, mapSlugcat=spear
-map: impl=none, region=PQ, room=F01, mapSlugcat=spear
-map: impl=none, region=PQ, room=F04, mapSlugcat=spear
 mod: CorrodedPassage
-
+map: region=PQ, room=C14, mapSlugcat=spear
+map: region=PQ, room=D03, mapSlugcat=spear
+map: region=PQ, room=F01, mapSlugcat=spear
+map: region=PQ, room=F04, mapSlugcat=spear
 
 === transcription: broadcast
 md-sourceDialogue: CorrodedPassage/PUPPQ1.txt
 [LIVE BROADCAST] - PRIVATE Unstable Daydream, Twelve Stars Above
 NSCP-TSA: I am worried.
-NSCP-TSA: My facility grounds keep worsening the more time passes.
-NSCP-TSA: Some parts are barely recognizable anymore...
+NSCP-TSA: I can see my facility turning into something unrecognizable.
+NSCP-TSA: I wonder what will be remembered of us in the future. After countless changes, surely it wouldn't be accurate at all.
 NSCP-UD: That is our fate.
 NSCP-UD: We have seen the world be reborn, and we must see it die, too.
-NSCP-UD: My communications arrays have been getting particularly abused by the rise in rainfall that wasn't expected.
-NSCP-TSA: How do you keep your calm?
+NSCP-UD: Our own archives could be faulty. Some of our creators were known for their lack of objectivity, after all.
+NSCP-TSA: How do you accept this?
 NSCP-UD: I don't.

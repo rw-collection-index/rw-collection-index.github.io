@@ -159,6 +159,7 @@ export const speakers: Record<string, SpeakerDef> = {
     "NSTM-WC": { name: "Winding Current", color: "#b38cff", asset: { src: "NSTM-WC", tint: Tint.mask("#b38cff") } },
     "NSTM-AA": { name: "AA", color: "#ffccb8", asset: { src: "NSTM-AA", tint: Tint.mask("#ffccb8") } },
     "NSTM-QR": { name: "QR", color: "#80ccb8", asset: { src: "NSTM-QR", tint: Tint.mask("#80ccb8") } },
+    "NSCW-HF": { name: "Halved Forest", color: "#8c8ce5", asset: { src: "iterator-any", tint: Tint.mask("#8c8ce5") } },
     // transcribers
     "broadcast": { name: "Broadcast" },
     "broadcast-pre-FP": { name: "Pre-Five Pebbles", shortName: "Pre-FP", transcriberColor: "#ffffff" },
@@ -167,6 +168,10 @@ export const speakers: Record<string, SpeakerDef> = {
     "saint": { name: "Saint", transcriberColor: "#aaf156", asset: { src: "saint" } },
     "artificer": { name: "Artificer", transcriberColor: "#70233c", asset: { src: "artificer" } },
     "spearmaster": { name: "Spearmaster", transcriberColor: "#4f2e69" },
+    "survivor": { name: "Survivor", transcriberColor: "#ffffff", asset: { src: "survivor" } },
+    "monk": { name: "Monk", transcriberColor: "#ffff73", asset: { src: "monk" } },
+    "hunter": { name: "Hunter", transcriberColor: "#ff7373", asset: { src: "hunter" } },
+    "echo": { name: "Echo", transcriberColor: "#f3c159", asset: { src: "echo" } },
     "FA": { asset: { src: "FA" } },
     "NSS": { asset: { src: "iterator-any" } },
     "UI": { asset: { src: "modded/unparalleled-innocence" } },
@@ -186,6 +191,11 @@ export const speakers: Record<string, SpeakerDef> = {
         name: "Chasing Wind (Gourmand)", shortName: "CW",
         transcriberColor: "#66d9bf",
         asset: { src: "modded/chasing-wind-gourmand" }
+    },
+    "chasing-wind-seer": {
+        name: "Chasing Wind (Seer)", shortName: "CW",
+        transcriberColor: "#66d9bf",
+        asset: { src: "modded/chasing-wind-seer" }
     },
     "seer": { name: "Seer", transcriberColor: "#b8cfa6", asset: { src: "modded/seer" } },
 };
@@ -294,6 +304,9 @@ export const regions: Record<string, RegionDef> = {
     "QL": { name: "Ashen Bow", color: "#88b0a5", image: "modded/AshenBow/thumb.webp" },
     "IP": { name: "Auxiliary Intake", color: "#137253", image: "modded/AuxiliaryIntake/thumb.webp" },
     "PV": { name: "Preservatory", color: "#91fb95", image: "modded/Preservatory/thumb.webp" },
+    "LW": { name: "Lush Mire", color: "#93cbaf", image: "modded/LushMire/thumb.webp" },
+    "M3": { name: "Aquifer Tunnels", color: "#4f8fd6", image: "modded/AquiferTunnels/thumb.webp" },
+    "AH": { name: "Abyssal Hollow", color: "#7fa3b0", image: "modded/AbyssalHollow/thumb.webp" },
 };
 
 // speakersColors and transcribersColors are internal only, used by variableDefinitions for string interpolation
@@ -472,6 +485,36 @@ export const mods: Record<string, ModDef> = {
             { title: "Mod Wiki", url: "https://rainworldmods.miraheze.org/wiki/Drainage_System_Plus" },
             { title: "Steam Workshop", url: "https://steamcommunity.com/sharedfiles/filedetails/?id=2993225799" },
             { title: "RainDB", url: "https://andrewfm.github.io/RainDB/#2993225799" },
+        ],
+    },
+    "LushMire": {
+        name: "Lush Mire",
+        regions: ["LW"],
+        image: "modded/LushMire/thumb.webp",
+        links: [
+            { title: "Mod Wiki", url: "https://rainworldmods.miraheze.org/wiki/Lush_Mire" },
+            { title: "Steam Workshop", url: "https://steamcommunity.com/sharedfiles/filedetails/?id=3014893271" },
+            { title: "RainDB", url: "https://andrewfm.github.io/RainDB/#3014893271" },
+        ],
+    },
+    "AquiferTunnels": {
+        name: "Aquifer Tunnels",
+        regions: ["M3"],
+        image: "modded/AquiferTunnels/thumb.webp",
+        links: [
+            { title: "Mod Wiki", url: "https://rainworldmods.miraheze.org/wiki/Aquifer_Tunnels_(RedHarbor71)" },
+            { title: "Steam Workshop", url: "https://steamcommunity.com/sharedfiles/filedetails/?id=3842793401" },
+            { title: "RainDB", url: "https://andrewfm.github.io/RainDB/#3842793401" },
+        ],
+    },
+    "AbyssalHollow": {
+        name: "Abyssal Hollow",
+        regions: ["AH"],
+        image: "modded/AbyssalHollow/thumb.webp",
+        links: [
+            { title: "Mod Wiki", url: "https://rainworldmods.miraheze.org/wiki/Abyssal_Hollow" },
+            { title: "Steam Workshop", url: "https://steamcommunity.com/sharedfiles/filedetails/?id=3836124699" },
+            { title: "RainDB", url: "https://andrewfm.github.io/RainDB/#3836124699" },
         ],
     },
 };
@@ -664,10 +707,13 @@ export const itemIconColors: Record<string, string> = {
     "LttM-rivulet.png": "#ffffff",
     "LttM-saint.png": "#4b7486",
     "modded/Aqueducts/thumb.webp": "#98a4a9",
+    "modded/AbyssalHollow/thumb.webp": "#13151f",
+    "modded/AquiferTunnels/thumb.webp": "#0c2ad6",
     "modded/ArchaicFacility/thumb.webp": "#3756bb",
     "modded/AshenBow/thumb.webp": "#283433",
     "modded/AuxiliaryIntake/thumb.webp": "#2a2a2b",
     "modded/chasing-wind-gourmand.png": "#f2b393",
+    "modded/chasing-wind-seer.png": "#ffcf3f",
     "modded/chasing-wind-spearmaster.png": "#ffeb04",
     "modded/chasing-wind.png": "#ffffff",
     "modded/ChasingWind/thumb.webp": "#162944",
@@ -678,6 +724,7 @@ export const itemIconColors: Record<string, string> = {
     "modded/GrayUrban/thumb.webp": "#66676f",
     "modded/HangingGardens/thumb.webp": "#eef4f0",
     "modded/LuminousCove/thumb.webp": "#2d4d5d",
+    "modded/LushMire/thumb.webp": "#274f39",
     "modded/MossFields/thumb.webp": "#44161d",
     "modded/Necropolis/thumb.webp": "#330f05",
     "modded/nsh.png": "#ffffff",

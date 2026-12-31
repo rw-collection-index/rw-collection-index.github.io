@@ -3,11 +3,11 @@ color: #2dbd2d
 secondaryColor: #99bf99
 type: pearl
 name: High
-map: impl=none, region=OA, room=A45, mapSlugcat=white
+map: region=OA, room=A45, mapSlugcat=white
 mod: Aqueducts
 
 === transcription: LttM-post-collapse
-md-sourceDialogue: ScorchedDistrict/high.txt
+md-sourceDialogue: Aqueducts/high.txt
 I can see a simplified diagram of a water purification plant.\n Two large constructions connected by a bridge of some sort.
 One large leg aswell as four smaller legs support the structure in the sky.
 It all appears to be quite standard stuff.\n The only thing of note is that it was constructed high in the air.\n Probably a flamboyant way to show off architectural skills, or for a religious purpose perhaps.

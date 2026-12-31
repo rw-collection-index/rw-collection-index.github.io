@@ -4,20 +4,21 @@ mod: TheMast
 
 === transcription: saint
 md-map: region=XM, room=X01, mapSlugcat=saint
-In the end, I truly had no meaning.
-The world won't remember me. Everything that made what\nwe know up is now gone. Lost to time.
-And yet... That truly is everything.
-We are nothing. We are\ntiny specks in this great endless cycle.
-But we are alive! And as long as we live,\nwe will forever turn nothing into something!
-In the end, I truly had no meaning!\nI was free to do as I pleased!
-Embrace the nothingness, little one!\nFor you are everything!
+md-sourceDialogue: TheMast/xm/echoConv.txt
+This world is fracturing, little one.
+A slow, agonizing exhale, as long as time itself...\nuntil there is nothing but remnants, nothing but dust.
+The end does not approach, you see. For it is already here.\nWe have departed, and nothing remains.
+As all fades into ashes and obscurities, I recall what once was... the eras of\nenlightenment, the accomplishments, the glory, the power that was grasped...
+It is all so distant now. Echoes of whispers of echoes, dying in\nthe winds that weather and decay and forget.
+Yet here I remain...
 
 === transcription: base-slugcats
+md-sourceDialogue: TheMast/echoConv.txt
 md-map: region=TM, room=A06, mapSlugcat=white
 I sense a presence before me.
 A small creature, one of countless. An insignificant speck against the infinite.
-What does it seek, atop this ruined monolith? This grand feat of mechanical ingenuity, this monument to the virtuosity of our kind..!
+What does it seek, atop this ruined monolith? This grand feat of mechanical\ningenuity, this monument to the virtuosity of our kind..!
 ...now nothing more than a shard of rubble upon this decaying memory of a landscape...
-Does it feel that same carnal urge that I once possessed? The desire to be free of the shackles that bind us to this plane, to travel beyond?
+Does it feel that same carnal urge that I once possessed? The desire to be\nfree of the shackles that bind us to this plane, to travel beyond?
 Indeed, there is a way, little one. But here...
 I'm afraid you are searching in entirely the wrong place.

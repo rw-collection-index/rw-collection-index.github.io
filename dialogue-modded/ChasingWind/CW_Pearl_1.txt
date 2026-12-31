@@ -1,0 +1,60 @@
+internalId: CW_Pearl_1
+color: #0700ff
+secondaryColor: #cbcaff
+type: pearl
+name: Sulfur
+mod: ChasingWind
+
+=== transcription: chasing-wind-seer
+md-map: region=CW, room=C17, mapSlugcat=white, impl=none
+md-sourceDialogue: ChasingWind/CW_Seer_CW_Pearl_1.txt
+This is a summary of a geologic prospection made around the island I was built on, prior to my conception.
+It highlights the close proximity between the local Living Rock wellspring and the closest aquifer, and the risk of contamination.
+Despite my best efforts, I am yet to learn the reason this risk was overlooked.
+Not long after my construction, a drilling site caused accumulated sulfur from the wellspring to seep into my aquifer.\nThis incident had devastating consequences on my structure, and on its surroundings.
+My water vapor became saturated with sulfur dioxide, and acid rain became a regular occurrence.
+It was of course of no concern to my short-sighted administrators, living above the clouds.
+The corrosion became unbearable. Some of my supports were at risk of collapsing. I had to act.
+I engineered an entire sulfur-eating microbiota, and injected it into my lymphatic systems.\nIt caused great relief... for a time. At least until my creators' departure.
+This microbiota has since proliferated everywhere, clogging arteries, rewiring circuitry and outcompeting purposed organisms for resources.
+This forced me into engineering a predator for it, from samples of a local bioluminescent mold.
+This mycelial organism is now firmly established within my superstructure. We live in symbiosis.\n It maintains my processing power by reconnecting some of my damaged systems, while I provide it with nutrients and warmth.
+Throughout all these cycles, I have noted a troubling development.
+I slowly realized I was aware of this organism’s propagation far beyond the limits of my structure.
+It is spreading rapidly, faster than I would have anticipated.\nI can feel it growing, feeding, and being consumed.
+This connection gives me a reach I never thought would be possible.
+It is difficult to describe it with words, curious creature.
+
+=== transcription: chasing-wind
+md-map: region=CW, room=C17, mapSlugcat=white, impl=none
+md-map: region=CW, room=C17RIV, mapSlugcat=rivulet, impl=none
+md-map: region=CW, room=C17ALT, mapSlugcat=artificer, impl=none
+md-sourceDialogue: ChasingWind/CW_CW_Pearl_1.txt
+This is a summary of a geologic prospection made around the island I was built on, prior to my conception.
+It highlights the close proximity between the local Living Rock wellspring and the closest aquifer, and the risk of contamination.
+Despite my best efforts, I am yet to learn the reason this risk was overlooked.
+Not long after my construction, a drilling site caused accumulated sulfur from the wellspring to seep into my aquifer.\nThis incident had devastating consequences on my structure, and on its surroundings.
+My water vapor became saturated with sulfur dioxide, and acid rain became a regular occurrence.
+It was of course of no concern to my short-sighted administrators, living above the clouds.
+The corrosion became unbearable. Some of my supports were at risk of collapsing. I had to act.
+I engineered an entire sulfur-eating microbiota, and injected it into my lymphatic systems.\nIt caused great relief... for a time. At least until my creators' departure.
+This microbiota has since proliferated everywhere, clogging arteries, rewiring circuitry and outcompeting purposed organisms for resources.
+This forced me into engineering a predator for it, from samples of a local bioluminescent mold. I started releasing it several cycles ago.\nBacteria levels are dropping, but this is a fragile balance, little one.
+
+=== transcription: FP-artificer
+md-map: region=CW, room=C17ALT, mapSlugcat=artificer, impl=none
+md-sourceDialogue: ChasingWind/CW_Sulfur-Artificer.txt
+This looks like a geological survey somewhere southeast of here.
+It refers to Living Rock, so I deduce this describes the grounds Chasing Wind was built on.
+Concerns were raised about the high risk of contamination of the local aquifer, but that didn't stop their creators.
+So much effort was put into spectacle and lavish celebrations, and so little concern for the long-lasting consequences of their acts.
+Such crude negligence.
+
+=== transcription: LttM-post-collapse
+md-map: region=CW, room=C17, mapSlugcat=white, impl=none
+md-map: region=CW, room=C17RIV, mapSlugcat=rivulet, impl=none
+md-map: region=CW, room=C17ALT, mapSlugcat=spear, impl=none
+md-sourceDialogue: ChasingWind/CW_Sulfur.txt
+This is the result of geological prospecting. I can locate it somewhere southeast of here.\nIt reports an aquifer in proximity to... a Living Rock wellspring?
+I don't know what Living Rock is, little creature. Looking at its description in the survey, it seems to come from deep within the earth.
+There are descriptions of numerous sulfur deposits surrounding this formation.\nIn some forms, this substance can be very dangerous. And the smell is not particularly pleasant either!

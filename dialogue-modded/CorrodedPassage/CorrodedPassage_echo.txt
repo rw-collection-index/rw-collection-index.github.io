@@ -1,48 +1,45 @@
-name: Soot covered Bones, Twice Reflected
 type: echo
+name: Soot covered Bones, Twice Reflected
 mod: CorrodedPassage
 
-=== transcription: saint
-md-map: region=PQ, room=PQ_F01SAINT, mapSlugcat=saint, impl=none
-In the end, I truly had no meaning.
-The world won't remember me. Everything that made what\nwe know up is now gone. Lost to time.
-And yet... That truly is everything.
-We are nothing. We are\ntiny specks in this great endless cycle.
-But we are alive! And as long as we live,\nwe will forever turn nothing into something!
-In the end, I truly had no meaning!\nI was free to do as I pleased!
-Embrace the nothingness, little one!\nFor you are everything!
+=== transcription: base-slugcats
+md-map: region=PQ, room=E03, mapSlugcat=white
+md-sourceDialogue: CorrodedPassage/echoConv.txt
+Curious. Another creature.
+Another cage of flesh and bone, not unlike my own.
+Living in our great world of ruin. Dead hands and silent\nmachines under the endless sky.
+Were we building our own prison under the shine of the stars?\nOr carving deep in the ground the way towards our freedom?
+Would they follow its call? Can they hear that same symphony humming from below?
+No... Such a runt could never\nunderstand such beauty!
 
 === transcription: artificer
-md-map: region=PQ, room=E01, mapSlugcat=artificer, impl=none
-md-map: region=PQ, room=E03, mapSlugcat=artificer, impl=none
-You hold a purpose.
-And yet... Does it make you feel any better?
-Raw anger, a cruel lust for violence.
-Does the world make you angry, too?\nI always hoped that the world would change.
-I was foolish, of course, for it is an unstoppable machine.\nNever changing, never ending. It existed long before us, and\nit will outlive us far into a future we won't comprehend.
-We aren't born for a reason. Our existance is meaningless,\nand in the big cycle of the world, we are nothing.
-So do whatever you please. Break free from your mortal bindings, my friend.\nGo after the goal that fuels your heart.
+md-map: region=PQ, room=E03, mapSlugcat=artificer
+md-sourceDialogue: CorrodedPassage/echoConv.txt
+Anger. Wrath.
+I can sense it inside its tiny body with such strength.
+How curious!\nAn enemy to many, in mind and body.
+A prison even tighter than mine could ever be.
+Will it ever achieve the freedom I now possess?
 
 === transcription: spearmaster
-md-map: region=PQ, room=E01, mapSlugcat=spear, impl=none
-md-map: region=PQ, room=E03, mapSlugcat=spear, impl=none
-You hold a purpose.
-You weren't made out of nothing.\nEvery part of your organism was designed with a goal in mind.
-There were no random factors involved in your creation.\nYou exist for a reason.
-And yet... Does it make you feel any better?
-We come into this world wrapped in flesh and bones.\nWe come empty handed, and so we leave too.
-We aren't born for a reason. Our existance is meaningless,\nand in the big cycle of the world, we are nothing.
-Why does anything matter, then? What are we\nsupposed to do within our mortality?
-You cannot talk. And yet I know...
-I... understand, little creature. Thank you.
+md-map: region=PQ, room=E03, mapSlugcat=spear
+md-sourceDialogue: CorrodedPassage/echoConv.txt
+Interesting.
+To not only able to understand, but\nto intertwine itself with our affairs.
+A tool, as many of us were.
+Chained to a task it can not comprehend. Ah, how cruel!
+But did we ever comprehend ours?
+Were we ever any less primal than they were?
 
-=== transcription: base-slugcats
-md-map: region=PQ, room=E01, mapSlugcat=spear, impl=none
-md-map: region=PQ, room=E03, mapSlugcat=spear, impl=none
-Why are you here, little one?
-What holds you tethered to this world?\nIs it the comfort of your own flesh? Or the fear of letting go of it?
-I was once just like you. A creature stuck inside my own mortality.
-But I was meant to be great! I was celebrated! I created marvelous things,\ngreater than myself! My name was known across the land!
-And look at me now. Sitting cycle after cycle in this place.
-Forgotten, meaningless.\nJust another sacrifice in it's path.
-Nothing mattered in the end.
+=== transcription: saint
+md-map: region=PQ, room=F01SAINT, mapSlugcat=saint
+md-sourceDialogue: CorrodedPassage/echoConv.txt
+...
+Here we are at the end of it all... you and I, little creature.
+Our machines, our ideas, our gods. All gone now below the sea of clouds.
+No more hopes, no more regrets. The world we built buried under dust and snow.
+A repetition. To be turned one day into new machines, new gods.
+Now nothing more than a distant memory.
+Then I ask you, you who sees in front and beyond...\nAre we finally free from our shackles?
+...
+Alone, at the end of the world...

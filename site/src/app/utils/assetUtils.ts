@@ -1,5 +1,7 @@
+export type MaskTint = { mode: "mask"; color: string; secondaryColor?: string }
+
 export type AssetTint =
-    | { mode: "mask"; color: string }
+    | MaskTint
     | { mode: "natural" }
 
 export interface GameAsset {
@@ -9,9 +11,22 @@ export interface GameAsset {
 }
 
 export const Tint = {
-    mask: (color: string | undefined): AssetTint | undefined => color ? { mode: "mask", color } : undefined,
+    mask: (color: string | undefined, secondaryColor?: string): AssetTint | undefined =>
+        color ? (secondaryColor ? { mode: "mask", color, secondaryColor } : { mode: "mask", color }) : undefined,
     natural: (): AssetTint => ({ mode: "natural" }),
 } as const
+
+/**
+ * The atlas that holds an asset's base sprite and its secondary tint overlay side by side, found by naming convention.
+ * For example "pearl" becomes "pearl-layered", an asset without such a file is tinted with its primary color only.
+ *
+ * @param src the asset source, with or without file extension
+ * @return the source of the layered atlas
+ */
+export function layeredAssetSrc(src: string): string {
+    const dot = src.lastIndexOf('.')
+    return dot > src.lastIndexOf('/') ? `${src.slice(0, dot)}-layered${src.slice(dot)}` : `${src}-layered`
+}
 
 // The public base path, empty ("") at the root deploy and in dev, or a "/segment" when served under a subpath.
 // All asset URLs are made absolute-from-base so they resolve correctly at any route depth (e.g. on /CC/moon/), which relative paths would not.

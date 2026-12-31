@@ -30,7 +30,7 @@ function resolvePatterns(value: unknown, variables: Record<string, string> = {})
             case 'randomPick': {
                 const len = params.length;
                 if (!randomPickCache[len]) {
-                    randomPickCache[len] = { indices: [...Array(len).keys()], position: len };
+                    randomPickCache[len] = { indices: Array.from({ length: len }, (_, i) => i), position: len };
                 }
                 const cache = randomPickCache[len];
                 if (cache.position >= cache.indices.length) {
@@ -107,7 +107,7 @@ function resolveTranscriberMetadata(transcriber: Transcriber, variables: Record<
 
     const mergedMap = shouldClearGlobal
         ? (resolved.map || [])
-        : [...new Set([...(baseMetadata.map || []), ...(resolved.map || [])])];
+        : Array.from(new Set([...(baseMetadata.map || []), ...(resolved.map || [])]));
 
     return {
         ...transcriber,
@@ -115,7 +115,7 @@ function resolveTranscriberMetadata(transcriber: Transcriber, variables: Record<
             ...baseMetadata,
             ...resolved,
             map: mergedMap,
-            tags: [...new Set([...(baseMetadata.tags || []), ...(resolved.tags || [])])],
+            tags: Array.from(new Set([...(baseMetadata.tags || []), ...(resolved.tags || [])])),
         },
     };
 }
@@ -137,6 +137,7 @@ function createVariableGroupEntry(baseId: string, parsed: ParsedDialogue, group:
 
     if (!resolvedMetadata.name) resolvedMetadata.name = resolvedTranscribers.find(t => t.metadata.name)?.metadata.name;
     if (!resolvedMetadata.color) resolvedMetadata.color = resolvedTranscribers.find(t => t.metadata.color)?.metadata.color;
+    if (!resolvedMetadata.secondaryColor) resolvedMetadata.secondaryColor = resolvedTranscribers.find(t => t.metadata.secondaryColor)?.metadata.secondaryColor;
     if (!resolvedMetadata.subType) resolvedMetadata.subType = resolvedTranscribers.find(t => t.metadata.subType)?.metadata.subType;
 
     if (!resolvedMetadata.tags || resolvedMetadata.tags.length === 0) {

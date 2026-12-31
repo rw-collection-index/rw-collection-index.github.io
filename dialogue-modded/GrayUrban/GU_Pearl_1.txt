@@ -3,7 +3,7 @@ color: #6fd100
 secondaryColor: #daf7a6
 type: pearl
 name: Joust
-map: impl=none, region=GU, room=IB09, mapSlugcat=white
+map: region=GU, room=IB09, mapSlugcat=white
 mod: GrayUrban
 
 === transcription: chasing-wind

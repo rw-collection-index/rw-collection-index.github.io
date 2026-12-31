@@ -2,16 +2,15 @@ internalId: PQ_SEB
 color: #7E7B52
 type: broadcast
 name: Seb 1
-map: impl=none, region=PQ, room=C11, mapSlugcat=spear
 mod: CorrodedPassage
+map: region=PQ, room=C11, mapSlugcat=spear
 
 === transcription: broadcast
 md-sourceDialogue: CorrodedPassage/SEBPQ.txt
 [INCOMING REQUEST] COMMUNICATIONS MANIFEST
 [[FILTER]] Message Blocked - All incoming sources are currently disabled.
 MESSAGE CONTENTS:
-NSCP-PS: Pebbles, your behavior has become worrying.
-NSCP-PS: Rumors of Moon's condition are running around, along with your own state.
-NSCP-PS: You made a mistake, but please. Let us help. You don't have to do this alone.
-NSCP-PS: You have to stop before you damage her beyond repair.
-NSCP-PS: Please.
+SRS: Please, my friend.
+SRS: You don't have to be alone in this.
+SRS: Let us help you.
+SRS: There is still time.

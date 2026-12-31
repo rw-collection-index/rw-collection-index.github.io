@@ -105,6 +105,7 @@ const arePropsEqual = (prevProps: PearlItemProps, nextProps: PearlItemProps) => 
         prevProps.pearl.id === nextProps.pearl.id &&
         prevProps.showTranscriberCount === nextProps.showTranscriberCount &&
         prevProps.pearl.metadata.color === nextProps.pearl.metadata.color &&
+        prevProps.pearl.metadata.secondaryColor === nextProps.pearl.metadata.secondaryColor &&
         prevProps.pearl.metadata.type === nextProps.pearl.metadata.type &&
         prevProps.pearl.transcribers.length === nextProps.pearl.transcribers.length &&
         prevProps.collectionVersion === nextProps.collectionVersion &&

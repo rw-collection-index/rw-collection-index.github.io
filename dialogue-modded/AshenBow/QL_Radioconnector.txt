@@ -2,8 +2,8 @@ internalId: QL_Ashen_Pearl_2
 color: #ff5050
 secondaryColor: #ac8c8c
 type: pearl
-name: Radio Spire Top
-map: impl=none, region=QL, room=receiverfields2, mapSlugcat=white
+name: Radio Connector
+map: region=QL, room=receiverfields2, mapSlugcat=white
 mod: AshenBow
 
 === transcription: LttM-post-collapse

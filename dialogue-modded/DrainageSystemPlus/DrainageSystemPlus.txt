@@ -1,12 +1,13 @@
 internalId: DrainageSystemPlus
 color: #5CD4A1
+secondaryColor: #b3fbdc
 type: pearl
 name: Jungle Green
-map: region=DS, room=C08, mapSlugcat=white, impl=none
+map: region=DS, room=C08p, mapSlugcat=white, impl=none
 mod: DrainageSystemPlus
 
 === transcription: LttM-post-collapse
-md-sourceDialogue: DS_C08p.txt
+md-sourceDialogue: DrainageSystemPlus/DS_C08p.txt
 Oh this is interesting, you got this pearl from that old drainage system, didn't you?\nI assumed those rusty tunnels would have collapsed by now.
 This pearl details plans to renovate the pipes and general structure to more modern standards.\nIt must have been written before or early in the iterator project.
 You see little creature, this torrential downpour which affects all life wasnt always like this.\nOriginally it was way more manageable and let's say... non lethal.

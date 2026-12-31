@@ -1,5 +1,4 @@
 import { RwAsset } from "../other/RwAsset"
-import { Tint } from "../../utils/assetUtils"
 import type { Dialogue, DialogueLine, PearlData } from "../../types/types"
 import { findSourceDialogue, getRegion, getSpeakerDef } from "../../utils/speakers"
 import { renderDialogueLine } from "../../utils/renderDialogueLine"
@@ -15,7 +14,7 @@ import copy from 'copy-to-clipboard';
 import RwShareTextEditor, { preProcessContent } from "../share/RwShareTextEditor";
 import { renderMonoText } from "./DialogueContent";
 import ReactDOMServer from 'react-dom/server';
-import { getTranscriberIcon } from "../../utils/transcriberUtils";
+import { getEntryIcon, getTranscriberIcon } from "../../utils/transcriberUtils";
 import { useAppContext } from "../../context/AppContext";
 
 interface DialogueActionTabsProps {
@@ -105,7 +104,7 @@ export function DialogueActionTabs({
     };
 
     {
-        const leftIconType = pearl.metadata.type === 'item' ? (pearl.metadata.subType || 'pearl') : pearl.metadata.type;
+        const { asset: leftAsset } = getEntryIcon(pearl);
         const multipleSameTranscribers = new Set(pearl.transcribers.map((transcriber: Dialogue) => transcriber.transcriber)).size !== pearl.transcribers.length;
         const { asset: rightAsset } = getTranscriberIcon(transcriberData, pearl, multipleSameTranscribers ? selectedTranscriberIndex : undefined);
 
@@ -149,7 +148,7 @@ export function DialogueActionTabs({
                                         onExport={() => console.log("export")}
                                         onOpen={() => {
                                         }}
-                                        leftIcon={<RwAsset src={leftIconType} tint={Tint.mask(pearl.metadata.color)} />}
+                                        leftIcon={<RwAsset {...leftAsset} />}
                                         leftText={(transcriberData.metadata.internalId ? transcriberData.metadata.internalId + " - " : "") + (transcriberData.metadata.name || pearl.metadata.name)}
                                         rightIcon={<RwAsset {...rightAsset} />}
                                         exportName={`${transcriberData.metadata.name || pearl.metadata.name}_${transcriberData.transcriber}`}

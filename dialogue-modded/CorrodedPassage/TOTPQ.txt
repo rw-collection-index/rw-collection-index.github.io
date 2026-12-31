@@ -1,0 +1,21 @@
+internalId: PQ_TOT
+color: #7E7B52
+type: broadcast
+name: Tot 1
+info: This broadcast cannot be encountered in the game, as it was not placed in any room.
+mod: CorrodedPassage
+
+=== transcription: broadcast
+md-sourceDialogue: CorrodedPassage/TOTPQ.txt
+[LIVE BROADCAST] - PUBLIC GROUP [SUMMITOFSUNSETS] Pilgrimaged Summit, Fourteen Polar Bones, Unstable Daydream
+NSCP-FPB: Like I was saying, it has become increasingly harder to obtain new information nowadays.
+NSCP-FPB: Even within our enormous databases, I find myself learning about other's projects quite often. I can't help but feel jealousy. Even with our enormous task, I feel we should've been left more databases to go through...
+NSCP-UD: That's what happens when you don't plan accordingly!~
+NSCP-PS: I share that feeling. The excitement that I feel when an obscure piece is retrieved!
+NSCP-PS: Multiple groups seem to be making a big archive of musical and artistic material. Multiple pieces even predating the use of void fluid.
+NSCP-FPB: Music? I'd argue that is not as useful as the biological records we could've had.
+NSCP-UD: I disagree. Think of how much information can be retrieved from such pieces. There are entire dynasties missing from our records from the lack of material on them. Entire thought periods now gone to time.
+NSCP-FPB: I suppose that's not entirely wrong...
+NSCP-PS: Have you seen those scavenger creatures roaming around? They are brave enough to even hunt my overseers. From the glimpses I've caught of them, they are quite the intelligent kind!
+NSCP-FPB: I am fascinated by them, yes...
+NSCP-FPB: I wonder if one day they'll rival our own creators.

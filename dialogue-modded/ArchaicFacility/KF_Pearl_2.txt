@@ -3,7 +3,7 @@ color: #16d1db
 secondaryColor: #0c7075
 type: pearl
 name: Weaver
-map: impl=none, region=KF, room=mossycoast03, mapSlugcat=white
+map: region=KF, room=mossycoast03, mapSlugcat=white
 mod: ArchaicFacility
 
 === transcription: chasing-wind-gourmand
@@ -34,6 +34,8 @@ And I think they weigh more than you.
 
 === transcription: LttM-post-collapse
 md-sourceDialogue: ArchaicFacility/KF_Pearl_2.txt
-The contents appear to be some form of automatic assembly blueprint for a very small organism.\n According to a description its a small tube that, upon receiving a specific electrical signal, becomes highly conductive.
-It was most likely used as a small part in more advanced circuits.
-According to an automatic log, this pearl was disconnected from an on-site manufacturing machine some time ago, its possible that the scavengers roaming this place tore it out!\nHold on to it and give it to any scavengers you find and they might give you something in return.
+Interesting, this pearl seems quite new. These lattices were certainly not cut when my citizens were still around!
+It documents the spread of a strange subspecies of arachnid.\nOne that's become quite aquainted to aquatic life.
+According to this pearl, they use self-made bubbles to travel on and through the ocean and bodies of water.\nReaching faraway shores.
+It seems like they must have come from a faraway land.\nIf they're here it must mean they're pretty global now!
+They certainly weren't around in my time. They don't look friendly.\nStay safe out there!
