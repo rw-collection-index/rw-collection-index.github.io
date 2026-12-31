@@ -159,6 +159,7 @@ export const speakers: Record<string, SpeakerDef> = {
     "NSTM-WC": { name: "Winding Current", color: "#b38cff", asset: { src: "NSTM-WC", tint: Tint.mask("#b38cff") } },
     "NSTM-AA": { name: "AA", color: "#ffccb8", asset: { src: "NSTM-AA", tint: Tint.mask("#ffccb8") } },
     "NSTM-QR": { name: "QR", color: "#80ccb8", asset: { src: "NSTM-QR", tint: Tint.mask("#80ccb8") } },
+    "NSCW-HF": { name: "Halved Forest", color: "#8c8ce5", asset: { src: "iterator-any", tint: Tint.mask("#8c8ce5") } },
     // transcribers
     "broadcast": { name: "Broadcast" },
     "broadcast-pre-FP": { name: "Pre-Five Pebbles", shortName: "Pre-FP", transcriberColor: "#ffffff" },

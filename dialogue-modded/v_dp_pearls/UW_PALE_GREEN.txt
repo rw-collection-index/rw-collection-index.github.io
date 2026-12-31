@@ -5,7 +5,7 @@ mod: ChasingWind
 md-sourceDialogue: ChasingWind/CW_Moon_Pearl_UW.txt
 This one is plain text. And is very long.
 It looks like a solemn dispute between two great houses of the city above Pebbles. Not much to learn here.
-This reminds me of my own benefactors. They divided themself into castes.
+This reminds me of my own creators. They divided themself into castes.
 They had a distinct way to build, very vertical... reaching for the sky. The more prestigious your caste was, the higher you would live.
 When they built me, only the most respectable had access to the area above my roof. The other still lived in the nearby urban area.
 After a while, weather changed to become as you know it now. The towers high above the clouds were left untouched, while lower districts often flooded from the torrential rain...

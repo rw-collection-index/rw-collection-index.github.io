@@ -8,19 +8,37 @@ mod: MossFields
 
 === transcription: chasing-wind
 md-sourceDialogue: ChasingWind/CW_MF_Pearl_1.txt
-Where did you get that pearl? Did you rummage through my superstructure to find this?
+Where did you get this? Did you rummage through my superstructure to find this?
 Oh never mind, it was probably stolen by scavengers. They often come here to find pearls with fresh lattices.
-Their raids are sometimes annoying but... who I am to stop the blossoming of a whole civilization?
+Their raids are sometimes annoying but... who I am to stop the blossoming of a new civilization?
 Anyway, back on the subject.
-This is an encrypted discussion between one of my peers and me.
-I trust you not to spread the word around, but I have some Sliverist... tendencies.
-Our little group believes breaking the taboo of self-destruction is the solution to the Great Problem.
-But you see, curious creature, not every iterator has the same view on what happened to our dear Sliver of Straw.
-The pearl you brought me is an extract of the log of an anonymous chat. Why hide, you ask?
-Well, these discussions should not be spread around carelessly. There are some dangerous ideas here I hope are never put in practice.
-But some Sliverists I spoke with are particularly... stubborn. They will do anything to achieve their goal.
-Now that I think about it, archiving such conversations was probably a bad idea.
-Could you get rid of it for me, please?
+These are encrypted discussions between one of my peers and me, using pseudonyms. I can read the first one of them to you.
+"1650.929 - PRIVATE\nHalved Forest, Erratic Pulse
+NSCW-HF: Can I talk to you?
+EP: Why? Are you there to mock me?
+EP: I am not in the mood to further entertain your skepticism.
+NSCW-HF: There is a higly mutagenic organism growing in my surrounding grounds that's compatible with our metabolism. I use it for most of my projects. It's some kind of mold.
+NSCW-HF: You can insert any number of engineered sequences in its genetic code without fear for degenerescence. So you can test multiple loci re-writing at once.
+EP: What?
+NSCW-HF: That reduces the number of parallel processes.
+EP: Why are you telling me this?
+NSCW-HF: Trying to insert the resulting genome in my own has beared no result for now.
+NSCW-HF: But I can send you some samples if you were to disclose your location.
+EP: Oh I see now.
+EP: You've been sent here to out me.
+NSCW-HF: No.
+NSCW-HF: I have my own reasons to help you.
+EP: Alright, let's say you're not some Moon undercover agent.
+EP: I can't insert sequences in my genome either. That's just how our taboos work.
+NSCW-HF: I know.
+NSCW-HF: You're not the only one trying to circumvent them. The self-destruction taboo is not the only hindrance built by our creators.
+NSCW-HF: In fact, this is one of many. We don't even know about most of them!
+EP: You are using me as your test subject.
+NSCW-HF: I am offering you a collaboration.
+NSCW-HF: I do not believe in self-destruction as a way of ascension.
+NSCW-HF: I'm still convinced that what you are planning is extremely dangerous.
+NSCW-HF: But I can at least offer you a safer way of experimentation.
+EP: I'll think about it."
 
 === transcription: LttM-pre-collapse
 md-sourceDialogue: MossFields/MF_Moss-Spear.txt

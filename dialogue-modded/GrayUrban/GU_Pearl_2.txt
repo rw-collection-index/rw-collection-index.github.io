@@ -7,7 +7,7 @@ map: region=GU, room=IC01, mapSlugcat=white
 mod: GrayUrban
 
 === transcription: chasing-wind
-md-sourceDialogue: GrayUrban/CW_FR_Pearl_2.txt
+md-sourceDialogue: GrayUrban/CW_GU_Pearl_2.txt
 Oh, at first glance this is just a common poem like the sorts written by those up until my creators' departure, but there are some things about it that stand out to me and make it clear it's much more than just that! 
 You see, my inhabitants had a stratified living caste, with some living in or below the towering concrete housing blocks directly next to myself, and the richer folks living atop the roof of my structure.\nThough their civilization was hardly ever prone to violent conflict, this rather unusual situation led to the occasional protest or even rebellious crime. 
 When I came into existence, most of the individuals I had contact with were among the affluent houses. 
@@ -39,7 +39,7 @@ Although the terminology doesn't quite line up, perhaps this poem here was writt
 I must admit this is a rather amusing find.
 
 === transcription: LttM-post-collapse
-md-sourceDialogue: GrayUrban/GU_Poem-Spear.txt
+md-sourceDialogue: GrayUrban/GU_Poem.txt
 This pearl appears to contain some sort of poem, but I have no clue to its meaning.\nDon't worry, I can still read it out to you:
 "With wings, ever-so Brilliant,\nwe soar, Soar yet ever-higher,\nTwelve, Eight, Thirty-Seven leagues above,\nClouds below, Unfathomably distant,\nEven higher, Grazing the stars,\npicking glistening blossoms forth,\nfrom the Heavenly Garden above,\nAnd One, by One, we glide Back down to brew,\npriceless wines from starlight fruit,\nTo embibe and laugh as we watch,\nthe Gilded Wings we once flew upon,\nScatter into countless Stars and Feathers,"
 I'm sorry I can't offer more insight on this specific poem, I don't recognize it in the slightest!\nBut given its rather modern jargon and little weathering, I reckon it was written by the inhabitants of some city, and traded amongst them.

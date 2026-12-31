@@ -2,6 +2,7 @@ internalId: KF_Pearl_1
 color: #a72020
 secondaryColor: #cfb5b5
 type: pearl
+info: The Spearmaster readings are not shown in the game, as the mod's file names use Spearmaster instead of the game's internal name Spear.
 name: Gutter
 map: region=KF, room=struts08, mapSlugcat=white
 mod: ArchaicFacility

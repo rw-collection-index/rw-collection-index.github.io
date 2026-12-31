@@ -14,7 +14,7 @@ EOC: ...as I was saying about the degrading systems.
 NSTM-WC: Fate truly has a way of instilling the most amusing misfortune upon us all.
 NSTM-WC: Now, before our ties are crossed once more - how have you all been?
 EOC: Ah, not much has changed. Our Sliverist collective is still going strong, 
-EOC: Someone going by 'Erratic Pulse' has been leaping about the channels, probing and prying about all<LINE>manners of things. Seems to have a real interest in self-ascension - or to be blunt, more of an obsession. 
+EOC: Someone going by 'Erratic Pulse' has been leaping about the channels, probing and prying about all\nmanners of things. Seems to have a real interest in self-ascension - or to be blunt, more of an obsession. 
 NSTM-WC: Any suspects?
 EOC: Don't tell anyone, but I think it may be Five Pebbles.
 NSTM-WC: Oh, really? Moon's little brother?
