@@ -7,7 +7,7 @@ map: region=IP, room=CHIMNEY03, mapSlugcat=white
 mod: AuxiliaryIntake
 
 === transcription: LttM-post-collapse
-md-sourceDialogue: AshenBow/IPLower.txt
+md-sourceDialogue: AuxiliaryIntake/IPLower.txt
 It's a family photo, and an old one at that.
 From their elaborate attire, it seems like they were high caste aristocrats, not that anyone is\naround to care about that stuff anymore. This family was also very small – containing only\ntwo children – but this was common among the higher castes, who usually forwent typical\ncreche systems.
 More interesting however, is the scenery. The photo was taken not too far from here! Rather than\nthe industrial landscape you inhabit today, this area was once renowned for its lakes, plant life, and\nrock formations. The rich nature and plentiful water made it a common spot for all sorts of\ntravellers and pilgrims - but also the perfect location for the construction of an iterator.

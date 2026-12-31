@@ -3,7 +3,7 @@ color: #caf567
 secondaryColor: #e7ffa6
 type: pearl
 name: Bridge
-map: region=TM, room=D08, mapSlugcat=white
+map: region=TM, room=D08, mapSlugcat=white, impl=none
 mod: TheMast
 
 === transcription: FP-artificer

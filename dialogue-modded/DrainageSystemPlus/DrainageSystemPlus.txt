@@ -1,8 +1,9 @@
 internalId: DrainageSystemPlus
 color: #5CD4A1
+secondaryColor: #b3fbdc
 type: pearl
 name: Jungle Green
-map: region=DS, room=C08, mapSlugcat=white, impl=none
+map: region=DS, room=C08p, mapSlugcat=white, impl=none
 mod: DrainageSystemPlus
 
 === transcription: LttM-post-collapse

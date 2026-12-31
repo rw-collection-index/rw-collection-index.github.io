@@ -20,7 +20,6 @@ md-sourceDialogue: FarShore/FR_Lava.txt
 Oh! You must have travelled far to find this one!
 This is a very old exploration report of an area out of reach of my overseers.
 I'm afraid I can't really offer complementary information, but I can read it to you!
-
 "We found a miracle!"
 "Deep within these uncharted lands, a geological marvel!"
 "Never before such formation has been observed in our known world. Void fluid! At the surface!"

@@ -2,6 +2,7 @@ internalId: TM_Broadcast4
 color: #b0a166
 type: broadcast
 name: Broadcast 4
+map: region=TM, room=SPEAREND, mapSlugcat=spear
 mod: TheMast
 
 === transcription: broadcast

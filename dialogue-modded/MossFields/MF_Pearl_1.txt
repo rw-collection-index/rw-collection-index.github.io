@@ -40,16 +40,6 @@ NSCW-HF: I'm still convinced that what you are planning is extremely dangerous.
 NSCW-HF: But I can at least offer you a safer way of experimentation.
 EP: I'll think about it."
 
-=== transcription: LttM-pre-collapse
-md-sourceDialogue: MossFields/MF_Moss-Spear.txt
-This is a poorly encrypted conversation log between two iterators from the local group, disguised as a shipment poem and using a now extinct dialect.\nThey are using alias, Erratic Pulse and Halved Forest.
-This was initially posted in a private sliverist group, but someone must have archived it.
-...
-The content is rather troubling.
-They are arguing about ways to defy the self-destruction taboo. Some of them are very gruesome.
-...
-I feel like I shouldn't be reading this. You can keep it.
-
 === transcription: FP-artificer
 md-sourceDialogue: MossFields/MF_Moss-Artificer.txt
 Interesting. This pearl is not quite what it appears to be.
@@ -62,6 +52,16 @@ This is an old archived conversation between a ... mysterious Erratic Pulse and 
 ...
 I would rather not reveal the subject of this conversation.
 Leave me, now.
+
+=== transcription: LttM-pre-collapse
+md-sourceDialogue: MossFields/MF_Moss-Spear.txt
+This is a poorly encrypted conversation log between two iterators from the local group, disguised as a shipment poem and using a now extinct dialect.\nThey are using alias, Erratic Pulse and Halved Forest.
+This was initially posted in a private sliverist group, but someone must have archived it.
+...
+The content is rather troubling.
+They are arguing about ways to defy the self-destruction taboo. Some of them are very gruesome.
+...
+I feel like I shouldn't be reading this. You can keep it.
 
 === transcription: LttM-post-collapse
 md-sourceDialogue: MossFields/MF_Moss.txt

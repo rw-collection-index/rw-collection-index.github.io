@@ -24,12 +24,6 @@ I've mentioned before what Void Fluid is, right? For a while only the mightest c
 The confidence of whoever wrote this pearl to be much more mask-off with their message would make sense, if it was written at a time when those below far outnumbered whoever remained above the clouds.\nEven if they found out, what could a few nobles do against the many people who were getting increasingly more fed up with their social disparity? 
 But in the end, this plan to sabotage the Garden never bore fruit,\nas eventually advancements in Void Fluid technology meant even the poorest laborers could afford to ascend in the same comfort the prestigious houses once bathed in.\nWhat an interesting find, little explorer!
 
-=== transcription: LttM-pre-collapse
-md-sourceDialogue: GrayUrban/GU_Poem-Spear.txt
-This pearl appears to contain a simple poem of sorts, likely traded amongst the inhabitants of a city up until the mass ascension.\nI don't recognize it or the importance to its meaning, but I'll still read it out to you nevertheless:
-"With wings, ever-so Brilliant,\nwe soar, Soar yet ever-higher,\nTwelve, Eight, Thirty-Seven leagues above,\nClouds below, Unfathomably distant,\nEven higher, Grazing the stars,\npicking glistening blossoms forth,\nfrom the Heavenly Garden above,\nAnd One, by One, we glide Back down to brew,\npriceless wines from starlight fruit,\nTo embibe and laugh as we watch,\nthe Gilded Wings we once flew upon,\nScatter into countless Stars and Feathers,"
-Thank you, I guess, little messenger.\nNormally reading these poems from my creators would be a chore, but in this dire situation, it does bring a weird sense of comfort.
-
 === transcription: FP-artificer
 md-sourceDialogue: GrayUrban/GU_Poem-Artificer.txt
 It's a poem, with short stanzas and complex yet vague descriptors commonly seen in modern literature up until the Mass Ascension.
@@ -37,6 +31,12 @@ The poem seems to describe an aeronautical excursion reaching the star-like heig
 Despite the long and proven history of the Void Sea and the countless uses of Void Fluid, there was a small group of contrarians who believed the answer to the Great Problem lied in the heavens above rather than deep below.
 Although the terminology doesn't quite line up, perhaps this poem here was written by such star-searchers,\nand whatever they supposedly found up there and used for their benefit was some sort of analog to the Void Fluid they used to power their great civilization.
 I must admit this is a rather amusing find.
+
+=== transcription: LttM-pre-collapse
+md-sourceDialogue: GrayUrban/GU_Poem-Spear.txt
+This pearl appears to contain a simple poem of sorts, likely traded amongst the inhabitants of a city up until the mass ascension.\nI don't recognize it or the importance to its meaning, but I'll still read it out to you nevertheless:
+"With wings, ever-so Brilliant,\nwe soar, Soar yet ever-higher,\nTwelve, Eight, Thirty-Seven leagues above,\nClouds below, Unfathomably distant,\nEven higher, Grazing the stars,\npicking glistening blossoms forth,\nfrom the Heavenly Garden above,\nAnd One, by One, we glide Back down to brew,\npriceless wines from starlight fruit,\nTo embibe and laugh as we watch,\nthe Gilded Wings we once flew upon,\nScatter into countless Stars and Feathers,"
+Thank you, I guess, little messenger.\nNormally reading these poems from my creators would be a chore, but in this dire situation, it does bring a weird sense of comfort.
 
 === transcription: LttM-post-collapse
 md-sourceDialogue: GrayUrban/GU_Poem.txt

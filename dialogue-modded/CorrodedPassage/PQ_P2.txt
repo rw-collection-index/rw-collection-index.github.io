@@ -4,10 +4,10 @@ secondaryColor: #5abf6f
 type: pearl
 name: Passage 2
 mod: CorrodedPassage
-map: region=PQ, room=D05, mapSlugcat=saint
-map: region=PQ, room=M04, mapSlugcat=white
 
-=== transcription: LttM-post-collapse
+=== transcription: LttM-saint
+md-map: region=PQ, room=D05, mapSlugcat=saint
+md-info: In Saint's campaign this pearl lies in D05, but Looks to the Moon does not read it and only speaks the lines she has for most pearls.\nThe text is her reading from the other campaigns.
 md-sourceDialogue: CorrodedPassage/PQ_PASSAGE2.txt
 This pearl contains an archived message authored by... Myself.
 It is a distress message sent briefly before my collapse.\nAlthough it seems this one wasn't able to reach them...
@@ -15,6 +15,15 @@ It is a distress message sent briefly before my collapse.\nAlthough it seems thi
 I'm sorry, I would like to talk about this no more.
 
 === transcription: FP-artificer
+md-map: region=PQ, room=M04, mapSlugcat=artificer
 md-sourceDialogue: CorrodedPassage/PQ_PASSAGE2-Artificer.txt
 Take this pearl and leave with it. I refuse to read its contents out loud.
 ...
+
+=== transcription: LttM-post-collapse
+md-map: region=PQ, room=M04, mapSlugcat=white
+md-sourceDialogue: CorrodedPassage/PQ_PASSAGE2.txt
+This pearl contains an archived message authored by... Myself.
+It is a distress message sent briefly before my collapse.\nAlthough it seems this one wasn't able to reach them...
+...
+I'm sorry, I would like to talk about this no more.

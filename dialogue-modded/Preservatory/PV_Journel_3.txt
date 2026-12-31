@@ -2,6 +2,7 @@ internalId: PV3
 color: #91fb95
 type: broadcast
 name: Journal 3
+map: region=PV, room=B07, mapSlugcat=spear
 mod: Preservatory
 
 === transcription: broadcast

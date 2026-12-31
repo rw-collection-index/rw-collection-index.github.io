@@ -3,7 +3,7 @@ color: #aac8ff
 secondaryColor: #f8bfff
 type: pearl
 name: Spine Bridge
-map: region=QL, room=grove, mapSlugcat=white
+map: region=QL, room=Grove, mapSlugcat=white
 mod: AshenBow
 
 === transcription: LttM-post-collapse

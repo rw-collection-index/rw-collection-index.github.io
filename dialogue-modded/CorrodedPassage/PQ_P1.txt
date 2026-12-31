@@ -6,6 +6,14 @@ name: Passage 1
 mod: CorrodedPassage
 map: region=PQ, room=C04, mapSlugcat=white
 
+=== transcription: FP-artificer
+md-sourceDialogue: CorrodedPassage/PQ_PASSAGE1-Artificer.txt
+This is old. It is the diagram of a long abandoned subway system.
+It was replaced before our creation was ever conceptualized. As such, it has\nsince become obsolete, and wouldn't prove of much use at all nowadays.
+I am even more sure that my construction destroyed part of the structure. As many things were.
+The only usefulness in this pearl is the unique design\nthat seems to predate most of my archived data.
+I guess that will be useful. Now, allow me to return to my work.
+
 === transcription: LttM-pre-collapse
 md-sourceDialogue: CorrodedPassage/PQ_PASSAGE1-Spear.txt
 It seems to be a graphic guide to the old subway connected the surface,\nthis one seems to be within the confines of the facility, nearby Five Pebbles.
@@ -21,11 +29,3 @@ Even before the void fluid revolution, the ancestors of my creators thought of a
 Eventually that system fell out of use in favor of the newer one, which allowed connection between\nfacilities even as my creators moved from the surface into the cities atop our structures.
 I do wonder sometimes, what purpose do these abandoned places serve now?\nWith no one in their halls it surely must feel lonely...
 Of course that must not be the case with creatures crawling within in the present.\nI am sure that you yourself would find quite the refuge in them!
-
-=== transcription: FP-artificer
-md-sourceDialogue: CorrodedPassage/PQ_PASSAGE1-Artificer.txt
-This is old. It is the diagram of a long abandoned subway system.
-It was replaced before our creation was ever conceptualized. As such, it has\nsince become obsolete, and wouldn't prove of much use at all nowadays.
-I am even more sure that my construction destroyed part of the structure. As many things were.
-The only usefulness in this pearl is the unique design\nthat seems to predate most of my archived data.
-I guess that will be useful. Now, allow me to return to my work.

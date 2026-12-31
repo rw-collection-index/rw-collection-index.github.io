@@ -7,7 +7,7 @@ map: region=IP, room=SPIRE, mapSlugcat=white
 mod: AuxiliaryIntake
 
 === transcription: LttM-post-collapse
-md-sourceDialogue: AshenBow/IPUpper.txt
+md-sourceDialogue: AuxiliaryIntake/IPUpper.txt
 This pearl is from the communication array within a section of Five Pebbles's intake system.\nBut I'm sure you knew that already, since you must have been the one to find it!
 Its contents are mostly a log of water influx rates, beginning with a ceremonial header. \nCuriously, this header is encrypted.
 Encrypting a pearl like this is very unusual. Unfortunately, I lack the processing power in my current\nstate to decode it. I'll see what I can glean from the data itself however, give me a second.
