@@ -1,8 +1,9 @@
-internalId: IPUpper
+internalId: IP2
 color: #710e29
+secondaryColor: #e93d6b
 type: pearl
 name: Photo
-map: region=IP, room=CHIMNEY03, mapSlugcat=white
+map: region=IP, room=SPIRE, mapSlugcat=white
 mod: AuxiliaryIntake
 
 === transcription: LttM-post-collapse

@@ -2,8 +2,8 @@ internalId: TM_Bridge
 color: #caf567
 secondaryColor: #e7ffa6
 type: pearl
-name: Spire
-map: region=TM, room=SD01, mapSlugcat=white
+name: Bridge
+map: region=TM, room=D08, mapSlugcat=white
 mod: TheMast
 
 === transcription: FP-artificer

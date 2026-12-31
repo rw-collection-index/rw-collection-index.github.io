@@ -2,7 +2,7 @@ internalId: QL_Ashen_Pearl_4
 color: #aac8ff
 secondaryColor: #f8bfff
 type: pearl
-name: Radio Spire Top
+name: Spine Bridge
 map: region=QL, room=grove, mapSlugcat=white
 mod: AshenBow
 

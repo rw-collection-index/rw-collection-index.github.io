@@ -192,6 +192,11 @@ export const speakers: Record<string, SpeakerDef> = {
         transcriberColor: "#66d9bf",
         asset: { src: "modded/chasing-wind-gourmand" }
     },
+    "chasing-wind-seer": {
+        name: "Chasing Wind (Seer)", shortName: "CW",
+        transcriberColor: "#66d9bf",
+        asset: { src: "modded/chasing-wind-seer" }
+    },
     "seer": { name: "Seer", transcriberColor: "#b8cfa6", asset: { src: "modded/seer" } },
 };
 
@@ -684,6 +689,7 @@ export const itemIconColors: Record<string, string> = {
     "modded/AshenBow/thumb.webp": "#283433",
     "modded/AuxiliaryIntake/thumb.webp": "#2a2a2b",
     "modded/chasing-wind-gourmand.png": "#f2b393",
+    "modded/chasing-wind-seer.png": "#ffcf3f",
     "modded/chasing-wind-spearmaster.png": "#ffeb04",
     "modded/chasing-wind.png": "#ffffff",
     "modded/ChasingWind/thumb.webp": "#162944",

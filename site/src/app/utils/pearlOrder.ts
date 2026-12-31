@@ -253,6 +253,7 @@ const moddedPearlOrder: PearlChapter[] = [
             {
                 name: "Other",
                 ids: [
+                    "CW_Pearl_1",
                     "CW_Moon_BigGoldenPearl",
                     "ChasingWind_echo",
                 ]
@@ -316,7 +317,7 @@ const moddedPearlOrder: PearlChapter[] = [
     }),
     modChapter("AuxiliaryIntake", {
         ids: [
-            "IPLower", "IPUpper"
+            "IP1", "IP2"
         ]
     }),
     modChapter("DrainageSystemPlus", {

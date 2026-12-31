@@ -1,5 +1,6 @@
-internalId: IPLower
+internalId: IP1
 color: #1eae97
+secondaryColor: #c0f2ea
 type: pearl
 name: Intake
 map: region=IP, room=CHIMNEY03, mapSlugcat=white
